@@ -1,0 +1,63 @@
+name: Flight Storm Watch — static forecast export
+
+# Twice daily, Perth time (AWST = UTC+8 year-round, no DST):
+#   04:30 AWST = 20:30 UTC (previous day)
+#   16:30 AWST = 08:30 UTC
+# GitHub cron can start a few minutes late; that's fine for forecasts.
+# Publishes docs/storm-watch.json (+ weekly-outlook.md) to GitHub Pages:
+#   https://<github-username>.github.io/<repo>/storm-watch.json
+# That URL goes into the Shopify section's "Storm Watch JSON URL" setting.
+# A failed/partial run exits non-zero and does NOT deploy, so the previous
+# good JSON keeps serving (complete-run semantics).
+
+on:
+  schedule:
+    - cron: "30 20 * * *"
+    - cron: "30 8 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: storm-watch-pages
+  cancel-in-progress: false
+
+jobs:
+  export-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install static-pipeline deps
+        run: pip install -r requirements-static.txt
+      - name: Fetch + compute (all 47 resorts or fail)
+        env:
+          # Repo secret: Settings -> Secrets and variables -> Actions.
+          # With the key set, the Open-Meteo customer endpoint is used.
+          OPEN_METEO_API_KEY: ${{ secrets.OPEN_METEO_API_KEY }}
+        run: python scripts/export_static.py --output docs/storm-watch.json --outlook docs/weekly-outlook.md
+      - name: Sanity-check JSON
+        run: |
+          python - <<'EOF'
+          import json
+          d = json.load(open("docs/storm-watch.json"))
+          n = sum(len(d[k]) for k in ("australia","new_zealand","japan","canada"))
+          assert n == 47, n
+          assert d["source"] == "open-meteo-commercial", d["source"]
+          print("OK", n, "resorts, updated", d["last_updated"])
+          EOF
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deployment
+        uses: actions/deploy-pages@v4
