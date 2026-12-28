@@ -1,0 +1,395 @@
+{
+ "country": "NZ",
+ "generated": "2026-12-28",
+ "origin": "Perth (PER)",
+ "flight_check": "Verified Dec 2026: Perth-Auckland non-stop year-round (Air New Zealand daily-ish + Qantas 3x/week Mon/Wed/Sat, ~6h15-6h25). Perth-Christchurch non-stop is summer-seasonal only (Air NZ 30 Nov 2026-7 May 2027 3x/week; Jetstar 27 Oct 2026-27 Mar 2027 3x/week) - not available in ski season. No Perth-Queenstown non-stop; Queenstown reached via Auckland, Sydney or Melbourne (Air NZ/Qantas/Jetstar). No prices.",
+ "resorts": {
+  "cardrona": {
+   "best_months": "July-September (peak base Aug; spring laps into early Oct)",
+   "who_suits": "Families, intermediates and park riders; NZ's most polished all-rounder with big beginner/intermediate terrain and serious parks.",
+   "routes": [
+    {
+     "label": "Fastest: via Auckland to Queenstown",
+     "airlines": [
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Auckland (non-stop) -> Queenstown",
+     "gateway": "Queenstown (ZQN)",
+     "ground_transfer": "Queenstown Airport -> Cardrona ~1h by resort bus/car via Crown Range; or base in Wanaka, ~35-40 min drive/bus to the mountain.",
+     "approx_total_time": "~10-12h door to door"
+    },
+    {
+     "label": "Via Sydney or Melbourne to Queenstown",
+     "airlines": [
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Sydney/Melbourne -> Queenstown",
+     "gateway": "Queenstown (ZQN)",
+     "ground_transfer": "Queenstown Airport -> Cardrona ~1h by resort bus/car via Crown Range; or base in Wanaka, ~35-40 min drive/bus to the mountain.",
+     "approx_total_time": "~10-13h door to door"
+    },
+    {
+     "label": "South Island road trip via Christchurch",
+     "airlines": [
+      "Air New Zealand",
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Auckland/Sydney/Melbourne -> Christchurch, then drive (or summer-seasonal Perth-Christchurch non-stop outside ski season)",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch -> Wanaka/Cardrona ~5.5-6h drive via Tekapo/Twizel and Lindis Pass, then 35-40 min up the mountain road.",
+     "approx_total_time": "~13-16h with drive; best split over 2 days"
+    }
+   ]
+  },
+  "treble-cone": {
+   "best_months": "Late July-September (needs a base; best after southerly storms)",
+   "who_suits": "Advanced/expert riders chasing steep off-piste, chutes and big vertical; limited beginner terrain.",
+   "routes": [
+    {
+     "label": "Fastest: via Auckland to Queenstown",
+     "airlines": [
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Auckland (non-stop) -> Queenstown",
+     "gateway": "Queenstown (ZQN)",
+     "ground_transfer": "Queenstown Airport -> Treble Cone ~1.5h drive/bus via Wanaka; base in Wanaka for a ~35 min drive to the field.",
+     "approx_total_time": "~10-12h door to door"
+    },
+    {
+     "label": "Via Sydney or Melbourne to Queenstown",
+     "airlines": [
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Sydney/Melbourne -> Queenstown",
+     "gateway": "Queenstown (ZQN)",
+     "ground_transfer": "Queenstown Airport -> Treble Cone ~1.5h drive/bus via Wanaka; base in Wanaka for a ~35 min drive to the field.",
+     "approx_total_time": "~10-13h door to door"
+    },
+    {
+     "label": "South Island road trip via Christchurch",
+     "airlines": [
+      "Air New Zealand",
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Auckland/Sydney/Melbourne -> Christchurch, then drive (or summer-seasonal Perth-Christchurch non-stop outside ski season)",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch -> Wanaka ~5.5-6h drive, then ~35 min to Treble Cone.",
+     "approx_total_time": "~13-16h with drive; best split over 2 days"
+    }
+   ]
+  },
+  "coronet-peak": {
+   "best_months": "July-September (snowmaking keeps it reliable; night skiing Wed/Fri in peak season)",
+   "who_suits": "Beginners to intermediates, families and short-stay Queenstown trips; closest field to town with night skiing.",
+   "routes": [
+    {
+     "label": "Fastest: via Auckland to Queenstown",
+     "airlines": [
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Auckland (non-stop) -> Queenstown",
+     "gateway": "Queenstown (ZQN)",
+     "ground_transfer": "Queenstown Airport/town -> Coronet Peak ~20-25 min by ski bus or car (sealed road).",
+     "approx_total_time": "~10-12h door to door"
+    },
+    {
+     "label": "Via Sydney or Melbourne to Queenstown",
+     "airlines": [
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Sydney/Melbourne -> Queenstown",
+     "gateway": "Queenstown (ZQN)",
+     "ground_transfer": "Queenstown Airport/town -> Coronet Peak ~20-25 min by ski bus or car (sealed road).",
+     "approx_total_time": "~10-13h door to door"
+    },
+    {
+     "label": "South Island road trip via Christchurch",
+     "airlines": [
+      "Air New Zealand",
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Auckland/Sydney/Melbourne -> Christchurch, then drive (or summer-seasonal Perth-Christchurch non-stop outside ski season)",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch -> Queenstown ~6-6.5h drive, then 20-25 min to Coronet Peak.",
+     "approx_total_time": "~13-16h with drive; best split over 2 days"
+    }
+   ]
+  },
+  "the-remarkables": {
+   "best_months": "July-September (sunny basins hold snow well into spring)",
+   "who_suits": "Progressing intermediates through experts; big beginner area plus chutes, bowls and parks, 45 min from Queenstown.",
+   "routes": [
+    {
+     "label": "Fastest: via Auckland to Queenstown",
+     "airlines": [
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Auckland (non-stop) -> Queenstown",
+     "gateway": "Queenstown (ZQN)",
+     "ground_transfer": "Queenstown Airport/town -> The Remarkables ~45 min by ski bus or car.",
+     "approx_total_time": "~10-12h door to door"
+    },
+    {
+     "label": "Via Sydney or Melbourne to Queenstown",
+     "airlines": [
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Sydney/Melbourne -> Queenstown",
+     "gateway": "Queenstown (ZQN)",
+     "ground_transfer": "Queenstown Airport/town -> The Remarkables ~45 min by ski bus or car.",
+     "approx_total_time": "~10-13h door to door"
+    },
+    {
+     "label": "South Island road trip via Christchurch",
+     "airlines": [
+      "Air New Zealand",
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Auckland/Sydney/Melbourne -> Christchurch, then drive (or summer-seasonal Perth-Christchurch non-stop outside ski season)",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch -> Queenstown ~6-6.5h drive, then ~45 min to The Remarkables.",
+     "approx_total_time": "~13-16h with drive; best split over 2 days"
+    }
+   ]
+  },
+  "mt-hutt": {
+   "best_months": "July-October (one of NZ's longest seasons; Aug-Sep most reliable)",
+   "who_suits": "All levels, especially intermediates/advanced wanting big vertical and wide-open Canterbury terrain; strong family setup at base.",
+   "routes": [
+    {
+     "label": "Fastest in ski season: via Auckland to Christchurch",
+     "airlines": [
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Auckland (non-stop) -> Christchurch",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch Airport -> Mt Hutt ~1.5h drive/shuttle; base in Methven (~35 min to the field, unsealed access road).",
+     "approx_total_time": "~11-13h door to door"
+    },
+    {
+     "label": "Via Sydney/Melbourne to Christchurch",
+     "airlines": [
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Sydney/Melbourne -> Christchurch",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch Airport -> Mt Hutt ~1.5h drive/shuttle; base in Methven (~35 min to the field, unsealed access road).",
+     "approx_total_time": "~11-14h door to door"
+    },
+    {
+     "label": "Summer-seasonal non-stop (not ski season)",
+     "airlines": [
+      "Air New Zealand",
+      "Jetstar"
+     ],
+     "route": "Perth -> Christchurch non-stop (Air NZ 30 Nov-7 May; Jetstar late Oct-late Mar only)",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch Airport -> Mt Hutt ~1.5h drive/shuttle; base in Methven (~35 min to the field, unsealed access road). Note: Perth-Christchurch non-stops (Air NZ 30 Nov 2026-7 May 2027, Jetstar 27 Oct 2026-27 Mar 2027) are summer-seasonal and do not cover the Jun-Oct ski season, so winter trips connect via Auckland/Sydney/Melbourne.",
+     "approx_total_time": "~6-6.5h flight + ground transfer, when operating"
+    }
+   ]
+  },
+  "craigieburn": {
+   "best_months": "Late July-September (club field; needs natural snow, best after storms)",
+   "who_suits": "Expert, self-reliant riders only: nutcracker rope tows, steep ungroomed chutes, no beginner terrain or grooming.",
+   "routes": [
+    {
+     "label": "Fastest in ski season: via Auckland to Christchurch",
+     "airlines": [
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Auckland (non-stop) -> Christchurch",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch Airport -> Craigieburn ~1.5-1.75h drive via Castle Hill (last stretch unsealed); stay on-mountain lodge or Castle Hill village.",
+     "approx_total_time": "~11-13h door to door"
+    },
+    {
+     "label": "Via Sydney/Melbourne to Christchurch",
+     "airlines": [
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Sydney/Melbourne -> Christchurch",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch Airport -> Craigieburn ~1.5-1.75h drive via Castle Hill (last stretch unsealed); stay on-mountain lodge or Castle Hill village.",
+     "approx_total_time": "~11-14h door to door"
+    },
+    {
+     "label": "Summer-seasonal non-stop (not ski season)",
+     "airlines": [
+      "Air New Zealand",
+      "Jetstar"
+     ],
+     "route": "Perth -> Christchurch non-stop (Air NZ 30 Nov-7 May; Jetstar late Oct-late Mar only)",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch Airport -> Craigieburn ~1.5-1.75h drive via Castle Hill (last stretch unsealed); stay on-mountain lodge or Castle Hill village. Note: Perth-Christchurch non-stops (Air NZ 30 Nov 2026-7 May 2027, Jetstar 27 Oct 2026-27 Mar 2027) are summer-seasonal and do not cover the Jun-Oct ski season, so winter trips connect via Auckland/Sydney/Melbourne.",
+     "approx_total_time": "~6-6.5h flight + ground transfer, when operating"
+    }
+   ]
+  },
+  "porters": {
+   "best_months": "July-September",
+   "who_suits": "Beginners to advanced wanting a quieter, family-friendly Canterbury day field close to Christchurch.",
+   "routes": [
+    {
+     "label": "Fastest in ski season: via Auckland to Christchurch",
+     "airlines": [
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Auckland (non-stop) -> Christchurch",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch Airport -> Porters ~1.25-1.5h drive via Springfield/Porters Pass; day-trip from Christchurch or stay at Porters Lodge/Castle Hill.",
+     "approx_total_time": "~11-13h door to door"
+    },
+    {
+     "label": "Via Sydney/Melbourne to Christchurch",
+     "airlines": [
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Sydney/Melbourne -> Christchurch",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch Airport -> Porters ~1.25-1.5h drive via Springfield/Porters Pass; day-trip from Christchurch or stay at Porters Lodge/Castle Hill.",
+     "approx_total_time": "~11-14h door to door"
+    },
+    {
+     "label": "Summer-seasonal non-stop (not ski season)",
+     "airlines": [
+      "Air New Zealand",
+      "Jetstar"
+     ],
+     "route": "Perth -> Christchurch non-stop (Air NZ 30 Nov-7 May; Jetstar late Oct-late Mar only)",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch Airport -> Porters ~1.25-1.5h drive via Springfield/Porters Pass; day-trip from Christchurch or stay at Porters Lodge/Castle Hill. Note: Perth-Christchurch non-stops (Air NZ 30 Nov 2026-7 May 2027, Jetstar 27 Oct 2026-27 Mar 2027) are summer-seasonal and do not cover the Jun-Oct ski season, so winter trips connect via Auckland/Sydney/Melbourne.",
+     "approx_total_time": "~6-6.5h flight + ground transfer, when operating"
+    }
+   ]
+  },
+  "ohau": {
+   "best_months": "July-September",
+   "who_suits": "Intermediate/advanced riders and couples/families wanting a remote lodge-based field with lake views; small but steep top section.",
+   "routes": [
+    {
+     "label": "Via Queenstown + drive",
+     "airlines": [
+      "Air New Zealand",
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Auckland/Sydney/Melbourne -> Queenstown, then drive",
+     "gateway": "Queenstown (ZQN)",
+     "ground_transfer": "Queenstown Airport -> Lake Ohau Lodge/Twizel ~2.5-3h drive; lodge to ski field ~15 min.",
+     "approx_total_time": "~13-15h door to door; consider a night in Queenstown or Twizel"
+    },
+    {
+     "label": "Via Christchurch + drive",
+     "airlines": [
+      "Air New Zealand",
+      "Qantas",
+      "Jetstar"
+     ],
+     "route": "Perth -> Auckland/Sydney/Melbourne -> Christchurch, then drive",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch Airport -> Lake Ohau ~3.5-4h drive via Geraldine/Tekapo/Twizel; lodge to field ~15 min.",
+     "approx_total_time": "~14-16h door to door"
+    },
+    {
+     "label": "Summer-seasonal non-stop to Christchurch (not ski season)",
+     "airlines": [
+      "Air New Zealand",
+      "Jetstar"
+     ],
+     "route": "Perth -> Christchurch non-stop (summer-seasonal only), then drive",
+     "gateway": "Christchurch (CHC)",
+     "ground_transfer": "Christchurch -> Lake Ohau ~3.5-4h drive. Note: Perth-Christchurch non-stops (Air NZ 30 Nov 2026-7 May 2027, Jetstar 27 Oct 2026-27 Mar 2027) are summer-seasonal and do not cover the Jun-Oct ski season, so winter trips connect via Auckland/Sydney/Melbourne.",
+     "approx_total_time": "~6-6.5h flight + 3.5-4h drive, when operating"
+    }
+   ]
+  },
+  "whakapapa": {
+   "best_months": "Late July-September (volcanic terrain needs base; spring often best)",
+   "who_suits": "All levels: NZ's largest ski area, huge beginner zone (Happy Valley) plus advanced volcanic chutes; weather-exposed.",
+   "routes": [
+    {
+     "label": "Fastest: via Auckland + Taupo domestic",
+     "airlines": [
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Auckland (non-stop) -> Taupo",
+     "gateway": "Taupo (TUO)",
+     "ground_transfer": "Taupo Airport -> Whakapapa ~1.5h drive via National Park village; stay National Park/Ohakune (~25-30 min to field).",
+     "approx_total_time": "~11-13h door to door"
+    },
+    {
+     "label": "Via Auckland + drive",
+     "airlines": [
+      "Air New Zealand",
+      "Qantas"
+     ],
+     "route": "Perth -> Auckland (non-stop), then drive south",
+     "gateway": "Auckland (AKL)",
+     "ground_transfer": "Auckland Airport -> Whakapapa/National Park ~4.5-5h drive.",
+     "approx_total_time": "~11-13h with drive"
+    },
+    {
+     "label": "Via Sydney to Wellington + drive",
+     "airlines": [
+      "Qantas",
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Sydney -> Wellington, then drive north",
+     "gateway": "Wellington (WLG)",
+     "ground_transfer": "Wellington Airport -> Ohakune/National Park ~3.5-4h drive up SH1/Desert Road or SH4.",
+     "approx_total_time": "~12-14h door to door"
+    }
+   ]
+  },
+  "turoa": {
+   "best_months": "Late July-September (longest vertical in NZ; spring corn often superb)",
+   "who_suits": "Intermediates to experts wanting long fall-line runs and NZ's biggest vertical; Ohakune is the base town.",
+   "routes": [
+    {
+     "label": "Fastest: via Auckland + Taupo domestic",
+     "airlines": [
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Auckland (non-stop) -> Taupo",
+     "gateway": "Taupo (TUO)",
+     "ground_transfer": "Taupo Airport -> Ohakune ~2h drive; Ohakune -> Turoa ~20 min (17km mountain road).",
+     "approx_total_time": "~11-13h door to door"
+    },
+    {
+     "label": "Via Auckland + drive",
+     "airlines": [
+      "Air New Zealand",
+      "Qantas"
+     ],
+     "route": "Perth -> Auckland (non-stop), then drive south",
+     "gateway": "Auckland (AKL)",
+     "ground_transfer": "Auckland Airport -> Ohakune ~4.5h drive; Ohakune -> Turoa ~20 min.",
+     "approx_total_time": "~11-13h with drive"
+    },
+    {
+     "label": "Via Sydney to Wellington + drive",
+     "airlines": [
+      "Qantas",
+      "Air New Zealand"
+     ],
+     "route": "Perth -> Sydney -> Wellington, then drive north",
+     "gateway": "Wellington (WLG)",
+     "ground_transfer": "Wellington Airport -> Ohakune/National Park ~3.5-4h drive up SH1/Desert Road or SH4.",
+     "approx_total_time": "~12-14h door to door"
+    }
+   ]
+  }
+ }
+}

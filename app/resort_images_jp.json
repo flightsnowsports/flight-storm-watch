@@ -1,0 +1,294 @@
+{
+  "niseko": {
+    "trailmap": {
+      "file": "fsw-niseko-trailmap.webp",
+      "source_url": "https://www.niseko.ne.jp/en/wp-content/uploads/2026/09/2026-27_NU_Trail-Map_EN-2048x1478.jpg",
+      "bytes": 78298
+    },
+    "logo": {
+      "file": "fsw-niseko-logo.webp",
+      "source_url": "https://www.niseko.ne.jp/en/wp-content/themes/niseko2019_p2/images/logo.png",
+      "bytes": 3786
+    },
+    "webcam": {
+      "file": "fsw-niseko-webcam.webp",
+      "source_url": "https://www.youtube.com/embed/z4xJYd7931A",
+      "bytes": 29126
+    },
+    "fallbacks": [
+      "Webcam still is the thumbnail of the official live-camera YouTube embed on niseko.ne.jp/en/livecamera (no direct still published).",
+      "Logo white \"UNITED\" text composited on dark background for legibility; logo source is small (101px)."
+    ]
+  },
+  "rusutsu": {
+    "trailmap": {
+      "file": "fsw-rusutsu-trailmap.webp",
+      "source_url": "https://rusutsu.com/wp-content/uploads/trail-map-winter_en-1.jpg",
+      "bytes": 74678
+    },
+    "logo": {
+      "file": "fsw-rusutsu-logo.webp",
+      "source_url": "https://rusutsu.com/assets/img/common/logo-wh@2x.png",
+      "bytes": 5248
+    },
+    "webcam": {
+      "file": "fsw-rusutsu-webcam.webp",
+      "source_url": "https://powdercam.net/app/show.php?serial_number=00000000996399a2",
+      "bytes": 20198
+    },
+    "fallbacks": [
+      "Webcam still from Powdercam feed embedded on rusutsu.com/en/live-mountain-cams (requires the force token in the official page markup).",
+      "White logo composited on dark background."
+    ]
+  },
+  "furano": {
+    "trailmap": {
+      "file": "fsw-furano-trailmap.webp",
+      "source_url": "https://www.princehotels.cn/en/ski/furano/mountain_map.jpg",
+      "bytes": 76862
+    },
+    "logo": {
+      "file": "fsw-furano-logo.webp",
+      "source_url": "https://www.princehotels.cn/en/ski/img/common/logo_psr.gif",
+      "bytes": 1610
+    },
+    "webcam": {
+      "file": "fsw-furano-webcam.webp",
+      "source_url": "https://live-image.panomax.com/cams/10898/recent_reduced.jpg",
+      "bytes": 38798
+    },
+    "fallbacks": [
+      "No Furano-specific logo on official Prince page; Prince Snow Resorts operator logo used.",
+      "Official princehotels.co.jp live-camera page is bot-blocked (Incapsula); still taken from the resort Panomax 360 camera (furano.panomax.com), centre-cropped from panorama strip."
+    ]
+  },
+  "hakuba": {
+    "trailmap": {
+      "file": "fsw-hakuba-trailmap.webp",
+      "source_url": "https://www.happo-one.jp/wp2019/wp-content/themes/happo-one2020/img/info/pamphlet/eng2022-2023/course_guide.jpg",
+      "bytes": 79158
+    },
+    "logo": {
+      "file": "fsw-hakuba-logo.webp",
+      "source_url": "https://www.happo-one.jp/wp2019/wp-content/themes/happo-one2020/img/svg/logo.svg",
+      "bytes": 26810
+    },
+    "webcam": {
+      "file": "fsw-hakuba-webcam.webp",
+      "source_url": "https://www.youtube.com/embed/21HCv58C99o",
+      "bytes": 33794
+    },
+    "fallbacks": [
+      "Resort represented by Hakuba Happo-One (official site in resort_links.json); trail map is the Happo-One course guide.",
+      "Webcam still is thumbnail of official live-camera YouTube embed (Nakiyama) on happo-one.jp.",
+      "Logo SVG rasterised to WebP."
+    ]
+  },
+  "nozawa-onsen": {
+    "trailmap": {
+      "file": "fsw-nozawa-onsen-trailmap.webp",
+      "source_url": "https://nozawaski.com/cms/wp-content/themes/nozawa-ski/assets/img/gelande/gelandemap_base2025-26.jpg",
+      "bytes": 69710
+    },
+    "logo": {
+      "file": "fsw-nozawa-onsen-logo.webp",
+      "source_url": "https://en.nozawaski.com/cms/wp-content/themes/nozawa_en_themes/common/img/logo-blk.svg",
+      "bytes": 13490
+    },
+    "webcam": {
+      "file": "fsw-nozawa-onsen-webcam.webp",
+      "source_url": "https://nozawaski.sakura.ne.jp/livecam/yamabiko.jpg",
+      "bytes": 75188
+    },
+    "fallbacks": [
+      "Logo SVG rasterised to WebP (black on transparent)."
+    ]
+  },
+  "myoko": {
+    "trailmap": {
+      "file": "fsw-myoko-trailmap.webp",
+      "source_url": "https://akr-ski.com/wp-content/themes/akakurakanko/images/slope-map.webp",
+      "bytes": 68268
+    },
+    "logo": {
+      "file": "fsw-myoko-logo.webp",
+      "source_url": "https://akr-ski.com/wp-content/themes/akakurakanko/images/footer-logo.png",
+      "bytes": 6556
+    },
+    "webcam": {
+      "file": "fsw-myoko-webcam.webp",
+      "source_url": "https://media.jcv.co.jp/onesrc/livecam/myoko/09SRftCrPrTGA.jpg",
+      "bytes": 13784
+    },
+    "fallbacks": [
+      "Resort represented by Akakura Kanko (akr-ski.com in resort_links.json); logo is Japanese-text footer logo, white on dark background.",
+      "Webcam still from Myoko City live camera linked on akr-ski.com."
+    ]
+  },
+  "shiga-kogen": {
+    "trailmap": {
+      "file": "fsw-shiga-kogen-trailmap.webp",
+      "source_url": "https://www.shigakogen.gr.jp/manage/wp-content/uploads/2024/11/centralMap-1536x1084.jpg",
+      "bytes": 74762
+    },
+    "logo": {
+      "file": "fsw-shiga-kogen-logo.webp",
+      "source_url": "https://www.shigakogen.gr.jp/manage/wp-content/themes/shiga_dx/assets/renew/img/logo_en.svg",
+      "bytes": 22552
+    },
+    "webcam": {
+      "file": "fsw-shiga-kogen-webcam.webp",
+      "source_url": "https://www.youtube.com/live/n4G4iQTme1g",
+      "bytes": 37706
+    },
+    "fallbacks": [
+      "Trail map is the Central area map (Shiga Kogen is 18 linked areas; no single piste map).",
+      "Webcam still is thumbnail of official YouTube live feed linked from shigakogen.gr.jp live page; direct cameras are IP-viewer only.",
+      "Logo SVG rasterised to WebP."
+    ]
+  },
+  "appi-kogen": {
+    "trailmap": {
+      "file": "fsw-appi-kogen-trailmap.webp",
+      "source_url": "https://www.appi.co.jp/snow-mountain-resort/assets/img/course/course_2026-27_all.jpg",
+      "bytes": 68382
+    },
+    "logo": {
+      "file": "fsw-appi-kogen-logo.webp",
+      "source_url": "https://www.appi.co.jp/wp-content/themes/appi-2025-revmap/asset-revamp/img/appi-logo-main.svg",
+      "bytes": 8932
+    },
+    "webcam": {
+      "file": "fsw-appi-kogen-webcam.webp",
+      "source_url": "https://www.youtube.com/embed/IwIjYGOFiew",
+      "bytes": 11946
+    },
+    "fallbacks": [
+      "Webcam still is thumbnail of official live-camera YouTube embed (ID served by appi.co.jp/camera/youtube.php).",
+      "White logo composited on dark background; SVG rasterised."
+    ]
+  },
+  "tomamu": {
+    "trailmap": {
+      "file": "fsw-tomamu-trailmap.webp",
+      "source_url": "https://www.snowtomamu.jp/assets/ski/images/ski-slope/course-map01-2026-en.png",
+      "bytes": 69802
+    },
+    "logo": {
+      "file": "fsw-tomamu-logo.webp",
+      "source_url": "https://www.snowtomamu.jp/assets/common/images/siteid-en.svg",
+      "bytes": 13578
+    },
+    "webcam": {
+      "file": "fsw-tomamu-webcam.webp",
+      "source_url": "https://www.snowtomamu.jp/assets/ski/images/ski-slope/hero.jpg",
+      "bytes": 44936
+    },
+    "fallbacks": [
+      "No official slope webcam found (webcam null in resort_links.json); webcam file is the official ski-slope hero photo as a fallback still, NOT a live camera.",
+      "Logo SVG rasterised to WebP."
+    ]
+  },
+  "kiroro": {
+    "trailmap": {
+      "file": "fsw-kiroro-trailmap.webp",
+      "source_url": "https://www.kiroro.co.jp/wp-content/uploads/2026/10/map_260730_en-002.jpg",
+      "bytes": 69974
+    },
+    "logo": {
+      "file": "fsw-kiroro-logo.webp",
+      "source_url": "https://www.kiroro.co.jp/wp-content/themes/kiroro_new_v2/images/logo_kiroro@2x.png",
+      "bytes": 5530
+    },
+    "webcam": {
+      "file": "fsw-kiroro-webcam.webp",
+      "source_url": "https://www.kiroro.co.jp/wp-content/themes/kiroro_new_v2/_template/getlivecameraimage1.php",
+      "bytes": 15708
+    },
+    "fallbacks": []
+  },
+  "madarao": {
+    "trailmap": {
+      "file": "fsw-madarao-trailmap.webp",
+      "source_url": "https://www.madarao.jp/system/wp-content/uploads/2025/09/map2026_2027_sizeB4_20261008.pdf",
+      "bytes": 75858
+    },
+    "logo": {
+      "file": "fsw-madarao-logo.webp",
+      "source_url": "https://www.madarao.jp/en (inline header SVG)",
+      "bytes": 37198
+    },
+    "webcam": {
+      "file": "fsw-madarao-webcam.webp",
+      "source_url": "https://madarao.jp/livecam/upload/Live-18.jpg",
+      "bytes": 15846
+    },
+    "fallbacks": [
+      "Trail map rendered from page 1 of official 2026-27 map PDF.",
+      "Logo extracted from inline header SVG on madarao.jp/en and rasterised."
+    ]
+  },
+  "zao-onsen": {
+    "trailmap": {
+      "file": "fsw-zao-onsen-trailmap.webp",
+      "source_url": "https://zaomountainresort.com/wp-content/uploads/2023/11/gmap2024_l.png",
+      "bytes": 67434
+    },
+    "logo": {
+      "file": "fsw-zao-onsen-logo.webp",
+      "source_url": "https://zaomountainresort.com/wp-content/themes/zao-spa-mobile/images/header/logo.png",
+      "bytes": 19120
+    },
+    "webcam": {
+      "file": "fsw-zao-onsen-webcam.webp",
+      "source_url": "https://www.youtube.com/embed/DnrgCsF1nAM",
+      "bytes": 53270
+    },
+    "fallbacks": [
+      "Webcam still is thumbnail of first official live-camera YouTube embed on zaomountainresort.com/live-camera-ski."
+    ]
+  },
+  "geto-kogen": {
+    "trailmap": {
+      "file": "fsw-geto-kogen-trailmap.webp",
+      "source_url": "https://www.getokogen.com/winter_en/01trail/images/course.gif",
+      "bytes": 75700
+    },
+    "logo": {
+      "file": "fsw-geto-kogen-logo.webp",
+      "source_url": "https://www.getokogen.com/winter/assets/images/getokogen_logo.png",
+      "bytes": 1214
+    },
+    "webcam": {
+      "file": "fsw-geto-kogen-webcam.webp",
+      "source_url": "https://skiday.app/vGGXMSuLbQgCcyVHvltO/869223040348748/images/latest",
+      "bytes": 17362
+    },
+    "fallbacks": [
+      "Official live.jpg was showing an under-maintenance slate; still taken from SkiDay camera embedded on getokogen.com winter page.",
+      "White logo composited on dark background."
+    ]
+  },
+  "lotte-arai": {
+    "trailmap": {
+      "file": "fsw-lotte-arai-trailmap.webp",
+      "source_url": "https://img.lottehotel.com/cms/asset/2026/01/29/36540/%E3%82%B3%E3%83%BC%E3%82%B9%E3%83%9E%E3%83%83%E3%83%972%20(1).jpg",
+      "bytes": 73838
+    },
+    "logo": {
+      "file": "fsw-lotte-arai-logo.webp",
+      "source_url": "https://img.lottehotel.com/cms/asset/2025/02/12/15027/img_clogo_lotte_hotels.svg",
+      "bytes": 5702
+    },
+    "webcam": {
+      "file": "fsw-lotte-arai-webcam.webp",
+      "source_url": "https://www.youtube.com/embed/6ivJGHPaIm4",
+      "bytes": 78222
+    },
+    "fallbacks": [
+      "No Lotte Arai-specific logo file on official site (resort name is text in header); Lotte Hotels chain logo used.",
+      "Webcam still is thumbnail of official live-camera YouTube embed on lottehotel.com slopes-guide page.",
+      "Logo SVG rasterised to WebP."
+    ]
+  }
+}

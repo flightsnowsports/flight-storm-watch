@@ -1,0 +1,292 @@
+{
+ "country": "AU",
+ "generated": "2026-12-28",
+ "note": "Official-site images only, optimised to max 800px wide WebP (quality ~55-80, all <80KB). Webcam stills captured 2026-12-28 in summer, so slopes are green/snow-free; re-capture in winter for snow imagery. Link out to official trail map/webcam pages (resort_links.json) for full-size/current versions rather than treating these snippets as authoritative.",
+ "asset_dir": "shopify/assets/resort-au",
+ "resorts": {
+  "falls-creek": {
+   "trailmap": {
+    "file": "fsw-falls-creek-trailmap.webp",
+    "path": "shopify/assets/resort-au/fsw-falls-creek-trailmap.webp",
+    "width": 640,
+    "height": 452,
+    "bytes": 66880,
+    "source_url": "https://www.fallscreek.com.au/wp-content/uploads/sites/67/2022/10/16695_FC_FA_OnMountain_TrailMaps_LEGEND_A3_DIGITAL_LR_Mar22.jpg",
+    "source_page": "https://www.fallscreek.com.au/winter-maps/ski-snowboard-trail-map/"
+   },
+   "logo": {
+    "file": "fsw-falls-creek-logo.webp",
+    "path": "shopify/assets/resort-au/fsw-falls-creek-logo.webp",
+    "width": 800,
+    "height": 613,
+    "bytes": 8708,
+    "source_url": "https://www.fallscreek.com.au/wp-content/uploads/sites/67/2021/03/FCRM-Logo_Winter_RGB_Primary.svg",
+    "source_page": "https://www.fallscreek.com.au/",
+    "note": "White SVG logo composited on dark background for visibility."
+   },
+   "webcam": {
+    "file": "fsw-falls-creek-webcam.webp",
+    "path": "shopify/assets/resort-au/fsw-falls-creek-webcam.webp",
+    "width": 800,
+    "height": 450,
+    "bytes": 24226,
+    "source_url": "https://www.fallscreek.com.au/wp-content/uploads/cam-fc-towers.jpg",
+    "source_page": "https://www.fallscreek.com.au/snow-cams/?season=summer",
+    "note": "Towers cam still captured 2026-12-28 (summer, no snow)."
+   }
+  },
+  "perisher": {
+   "trailmap": {
+    "file": "fsw-perisher-trailmap.webp",
+    "path": "shopify/assets/resort-au/fsw-perisher-trailmap.webp",
+    "width": 640,
+    "height": 451,
+    "bytes": 74130,
+    "source_url": "https://www.perisher.com.au/images/2025/Trail_Maps/UpdatedTrailMap26.jpg",
+    "source_page": "https://www.perisher.com.au/plan-your-trip/new-to-perisher/trail-maps"
+   },
+   "logo": {
+    "file": "fsw-perisher-logo.webp",
+    "path": "shopify/assets/resort-au/fsw-perisher-logo.webp",
+    "width": 235,
+    "height": 78,
+    "bytes": 3216,
+    "source_url": "https://www.perisher.com.au/images/perisher-logo-sqr.png",
+    "source_page": "https://www.perisher.com.au/"
+   },
+   "webcam": {
+    "file": "fsw-perisher-webcam.webp",
+    "path": "shopify/assets/resort-au/fsw-perisher-webcam.webp",
+    "width": 800,
+    "height": 450,
+    "bytes": 63936,
+    "source_url": "https://www.perisher.com.au/images/cams/XfrontBig.jpg",
+    "source_page": "https://www.perisher.com.au/reports-cams/cams",
+    "note": "Front Valley cam still captured 2026-12-28 (summer)."
+   }
+  },
+  "thredbo": {
+   "trailmap": {
+    "file": "fsw-thredbo-trailmap.webp",
+    "path": "shopify/assets/resort-au/fsw-thredbo-trailmap.webp",
+    "width": 640,
+    "height": 461,
+    "bytes": 72558,
+    "source_url": "https://cdn.thredbo.com.au/wp-content/uploads/2026/05/29115602/260325-1-Winter-2026-Tear-off-Trail_lowres.pdf",
+    "source_page": "https://www.thredbo.com.au/the-mountain/mountain-map/",
+    "note": "Page 1 of official Winter 2026 tear-off trail map PDF rendered to image."
+   },
+   "logo": {
+    "file": "fsw-thredbo-logo.webp",
+    "path": "shopify/assets/resort-au/fsw-thredbo-logo.webp",
+    "width": 180,
+    "height": 139,
+    "bytes": 3046,
+    "source_url": "https://www.thredbo.com.au/wp-content/themes/thredbo-2017/dist/images/logos/main-logo.png",
+    "source_page": "https://www.thredbo.com.au/"
+   },
+   "webcam": {
+    "file": "fsw-thredbo-webcam.webp",
+    "path": "shopify/assets/resort-au/fsw-thredbo-webcam.webp",
+    "width": 800,
+    "height": 450,
+    "bytes": 70414,
+    "source_url": "https://thredbo-services-prod-s3-sftp-server-public.s3.ap-southeast-2.amazonaws.com/webcams/KosciuszkoExpress01.jpg",
+    "source_page": "https://www.thredbo.com.au/weather/snow-cams/",
+    "note": "Kosciuszko Express cam still captured 2026-12-28 (summer); image hosted on Thredbo's S3 bucket linked from official cams page."
+   }
+  },
+  "mount-hotham": {
+   "trailmap": {
+    "file": "fsw-mount-hotham-trailmap.webp",
+    "path": "shopify/assets/resort-au/fsw-mount-hotham-trailmap.webp",
+    "width": 720,
+    "height": 427,
+    "bytes": 74126,
+    "source_url": "https://www.mthotham.com.au/Portals/0/OpenContent/Files/3049/h_25_Trail_Map_240425_rgb.jpg?w=2000&format=webp",
+    "source_page": "https://www.mthotham.com.au/mountain/explore/trail-maps"
+   },
+   "logo": {
+    "file": "fsw-mount-hotham-logo.webp",
+    "path": "shopify/assets/resort-au/fsw-mount-hotham-logo.webp",
+    "width": 800,
+    "height": 137,
+    "bytes": 5018,
+    "source_url": "https://www.mthotham.com.au/Portals/_default/skins/hotham2025/dist/images/logo.svg",
+    "source_page": "https://www.mthotham.com.au/"
+   },
+   "webcam": {
+    "file": "fsw-mount-hotham-webcam.webp",
+    "path": "shopify/assets/resort-au/fsw-mount-hotham-webcam.webp",
+    "width": 800,
+    "height": 450,
+    "bytes": 50960,
+    "source_url": "https://www.mthotham.com.au/Portals/0/webcams/hc_basin.jpg?format=webp&w=1600",
+    "source_page": "https://www.mthotham.com.au/mountain/conditions/snow-cams",
+    "note": "Heavenly Valley/Basin cam still captured 2026-12-28 (summer)."
+   }
+  },
+  "mount-buller": {
+   "trailmap": {
+    "file": "fsw-mount-buller-trailmap.webp",
+    "path": "shopify/assets/resort-au/fsw-mount-buller-trailmap.webp",
+    "width": 652,
+    "height": 436,
+    "bytes": 64054,
+    "source_url": "https://www.mtbuller.com.au/hs-fs/hubfs/Trail%20Map%20Mt%20Buller%20Thumbnail.png?width=1630&height=1090&name=Trail%20Map%20Mt%20Buller%20Thumbnail.png",
+    "source_page": "https://www.mtbuller.com.au/winter/maps",
+    "note": "Official site serves this map at max 652px wide via HubSpot regardless of width parameter."
+   },
+   "logo": {
+    "file": "fsw-mount-buller-logo.webp",
+    "path": "shopify/assets/resort-au/fsw-mount-buller-logo.webp",
+    "width": 800,
+    "height": 771,
+    "bytes": 24778,
+    "source_url": "https://www.mtbuller.com.au/hubfs/logos/Buller%20Snowflake_pos_RGB_transp.png",
+    "source_page": "https://www.mtbuller.com.au/winter",
+    "note": "Snowflake mark only (official header logo file); no wordmark in source."
+   },
+   "webcam": {
+    "file": "fsw-mount-buller-webcam.webp",
+    "path": "shopify/assets/resort-au/fsw-mount-buller-webcam.webp",
+    "width": 720,
+    "height": 405,
+    "bytes": 69670,
+    "source_url": "https://mtbuller.idnetwork.com.au/cams-mt-buller/VillageCam.jpg",
+    "source_page": "https://www.mtbuller.com.au/winter/weather/web-cams?hsLang=en-au",
+    "note": "Village cam still captured 2026-12-28 (summer); cam host linked from official webcams page."
+   }
+  },
+  "charlotte-pass": {
+   "trailmap": {
+    "file": "fsw-charlotte-pass-trailmap.webp",
+    "path": "shopify/assets/resort-au/fsw-charlotte-pass-trailmap.webp",
+    "width": 800,
+    "height": 533,
+    "bytes": 61316,
+    "source_url": "https://charlottepass.com.au/wp-content/uploads/2026/10/CPSR-Trail-Map-2026-1-scaled.jpg",
+    "source_page": "https://charlottepass.com.au/on-mountain/#Trail-Map",
+    "note": "Official 2026 trail map JPG. Site HTML is bot-challenged to curl; image URL obtained from official page's Download Map link and file downloaded direct."
+   },
+   "logo": {
+    "file": "fsw-charlotte-pass-logo.webp",
+    "path": "shopify/assets/resort-au/fsw-charlotte-pass-logo.webp",
+    "width": 300,
+    "height": 170,
+    "bytes": 4494,
+    "source_url": "https://charlottepass.com.au/wp-content/uploads/2026/10/CPSR-Escape-and-Season-Pass-Terms-and-Conditions-v2027.pdf",
+    "source_page": "https://charlottepass.com.au/",
+    "note": "Logo cropped from header of official PDF on charlottepass.com.au (white on brand red) as site HTML is bot-challenged to curl and no standalone logo file was exposed."
+   },
+   "webcam": {
+    "file": "fsw-charlotte-pass-webcam.webp",
+    "path": "shopify/assets/resort-au/fsw-charlotte-pass-webcam.webp",
+    "width": 800,
+    "height": 450,
+    "bytes": 59918,
+    "source_url": "https://charlottepass.com.au/charlottepass/webcam/Chairlift/current.jpg",
+    "source_page": "https://charlottepass.com.au/on-mountain/#snow-cams",
+    "note": "Chairlift cam still captured 2026-12-28 (summer)."
+   }
+  },
+  "selwyn": {
+   "trailmap": null,
+   "logo": {
+    "file": "fsw-selwyn-logo.webp",
+    "path": "shopify/assets/resort-au/fsw-selwyn-logo.webp",
+    "width": 370,
+    "height": 150,
+    "bytes": 5894,
+    "source_url": "https://selwynsnow.com.au/wp-content/uploads/2026/10/SSR-2027-Season-Pass-Terms-and-Conditions.pdf",
+    "source_page": "https://selwynsnow.com.au",
+    "note": "Logo cropped from header of official PDF on selwynsnow.com.au (white on brand navy) as site HTML is bot-challenged to curl and no standalone logo file was exposed."
+   },
+   "webcam": null
+  },
+  "mount-baw-baw": {
+   "trailmap": {
+    "file": "fsw-mount-baw-baw-trailmap.webp",
+    "path": "shopify/assets/resort-au/fsw-mount-baw-baw-trailmap.webp",
+    "width": 800,
+    "height": 570,
+    "bytes": 70518,
+    "source_url": "https://mountbawbaw.com.au/app/uploads/2022/02/Baw-BAw-resort-map-2026-2-1-1-scaled.jpg",
+    "source_page": "https://mountbawbaw.com.au/the-resort/downloads-maps/"
+   },
+   "logo": {
+    "file": "fsw-mount-baw-baw-logo.webp",
+    "path": "shopify/assets/resort-au/fsw-mount-baw-baw-logo.webp",
+    "width": 683,
+    "height": 241,
+    "bytes": 6480,
+    "source_url": "https://mountbawbaw.com.au/app/themes/mtbawbaw/assets/images/logo_reversed.svg",
+    "source_page": "https://mountbawbaw.com.au/",
+    "note": "Reversed (white/orange) SVG logo composited on dark background; source viewBox widened as it clipped the wordmark."
+   },
+   "webcam": {
+    "file": "fsw-mount-baw-baw-webcam.webp",
+    "path": "shopify/assets/resort-au/fsw-mount-baw-baw-webcam.webp",
+    "width": 800,
+    "height": 450,
+    "bytes": 17276,
+    "source_url": "https://webcams.alpineresorts.vic.gov.au/latest/baw/baw-baw-village.webp",
+    "source_page": "https://mountbawbaw.com.au/reports/off-line/",
+    "note": "Village cam still captured 2026-12-28 (summer); Alpine Resorts Victoria cam host linked from official webcams page."
+   }
+  },
+  "ben-lomond": {
+   "trailmap": {
+    "file": "fsw-ben-lomond-trailmap.webp",
+    "path": "shopify/assets/resort-au/fsw-ben-lomond-trailmap.webp",
+    "width": 800,
+    "height": 565,
+    "bytes": 68858,
+    "source_url": "https://benlomondalpineresort.com.au/wp-content/uploads/2026/02/BEN_LOMOND_map26.png",
+    "source_page": "https://benlomondalpineresort.com.au/ski-tasmania/"
+   },
+   "logo": {
+    "file": "fsw-ben-lomond-logo.webp",
+    "path": "shopify/assets/resort-au/fsw-ben-lomond-logo.webp",
+    "width": 759,
+    "height": 637,
+    "bytes": 17426,
+    "source_url": "https://benlomondalpineresort.com.au/wp-content/uploads/2022/04/logo-BenLomondAlpineResort-colour.svg",
+    "source_page": "https://benlomondalpineresort.com.au",
+    "note": "Colour SVG logo composited on white (light-grey strapline)."
+   },
+   "webcam": {
+    "file": "fsw-ben-lomond-webcam.webp",
+    "path": "shopify/assets/resort-au/fsw-ben-lomond-webcam.webp",
+    "width": 640,
+    "height": 360,
+    "bytes": 67908,
+    "source_url": "https://snow.net.au/cams/village.jpg",
+    "source_page": "https://benlomondalpineresort.com.au/weather-cam/",
+    "note": "Village cam still captured 2026-12-28 (summer, timestamp in frame); cam host linked from official weather-cam page."
+   }
+  }
+ },
+ "fallbacks": [
+  {
+   "slug": "selwyn",
+   "kind": "trailmap",
+   "file": null,
+   "reason": "No official trail-map URL in resort_links.json (null, known) and none obtainable: selwynsnow.com.au HTML and its 2026 Groups Information Pack PDF (which contains an orientation map) return a bot-challenge page to curl. Homepage links a Trail Map but exposes no downloadable map image to a non-browser client.",
+   "fallback": "Use fsw-selwyn-logo.webp plus link out to https://selwynsnow.com.au (Trail Map / Snow Cams sections) until an official map file can be captured in a browser session."
+  },
+  {
+   "slug": "selwyn",
+   "kind": "webcam",
+   "file": null,
+   "reason": "Official cam stills exist (https://selwynsnow.com.au/cams/ROC/current.jpg, /cams/NCC/current.jpg, /cams/TSC/current.jpg, linked from homepage) but return the bot-challenge HTML page to curl even with referer/query string; only wp-content/uploads files bypass it.",
+   "fallback": "Link out to https://selwynsnow.com.au Snow Cams section / Twitch live stream embedded on homepage; re-capture still in a browser session or in winter."
+  }
+ ],
+ "counts": {
+  "resorts": 9,
+  "expected": 27,
+  "obtained": 25,
+  "missing": 2
+ }
+}

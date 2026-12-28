@@ -1,0 +1,427 @@
+{
+ "generated": "2026-12-28",
+ "origin": "Perth, Western Australia (PER)",
+ "note": "Routes checked Dec 2026. No non-stop Perth-Canada flights; Sydney/Brisbane-Vancouver non-stops on Qantas/Air Canada are the backbone. Air Canada Singapore-Vancouver non-stop ends late Jan 2027. Times are approximate door-to-door elapsed incl. typical connections and ground transfer; schedules vary by day/season. No prices.",
+ "resorts": {
+  "whistler": {
+   "best_months": "Late Jan to mid-Mar for coldest snow and full alpine; late Feb/Mar balances base depth with longer days. Dec/early Jan is peak crowds and the village can be wet at low elevation.",
+   "who_suits": "Strong intermediates to experts who want the biggest terrain, parks and nightlife in Canada; families who want a full-service village. Less ideal for powder purists chasing dry interior snow or anyone on a tight budget.",
+   "routes": [
+    {
+     "label": "Fastest via Sydney",
+     "airlines": "Qantas or Air Canada (Perth-Sydney domestic + Sydney-Vancouver non-stop)",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR)",
+     "gateway": "Vancouver (YVR)",
+     "ground_transfer": "YVR Skylynx coach or Whistler Shuttle direct from YVR arrivals, approx 2.5-3 hrs up the Sea-to-Sky Hwy to Whistler Village",
+     "approx_total_time": "Approx 23-26 hrs door to door"
+    },
+    {
+     "label": "Via Brisbane",
+     "airlines": "Qantas/Virgin Australia Perth-Brisbane + Air Canada Brisbane-Vancouver non-stop",
+     "route": "Perth (PER) - Brisbane (BNE) - Vancouver (YVR)",
+     "gateway": "Vancouver (YVR)",
+     "ground_transfer": "YVR Skylynx / Whistler Shuttle coach, approx 2.5-3 hrs",
+     "approx_total_time": "Approx 24-27 hrs door to door"
+    },
+    {
+     "label": "Via Singapore (seasonal end)",
+     "airlines": "Singapore Airlines Perth-Singapore + Air Canada Singapore-Vancouver non-stop",
+     "route": "Perth (PER) - Singapore (SIN) - Vancouver (YVR)",
+     "gateway": "Vancouver (YVR)",
+     "ground_transfer": "YVR Skylynx / Whistler Shuttle coach, approx 2.5-3 hrs. Note: Air Canada Singapore-Vancouver non-stop ends late Jan 2027, so this routing is Dec 2026/early Jan 2027 only.",
+     "approx_total_time": "Approx 25-28 hrs door to door"
+    }
+   ]
+  },
+  "fernie": {
+   "best_months": "Late Jan-Feb for the famous Fernie powder dumps once the five bowls are filled in; early Mar still delivers with a deeper base. Rain can hit the lower mountain in mild Dec spells.",
+   "who_suits": "Powder-chasing intermediates and advanced riders who like a real mining town, steep bowls and tree riding over a polished resort village. Great Powder Highway road-trip anchor.",
+   "routes": [
+    {
+     "label": "Via Calgary",
+     "airlines": "Qantas/Air Canada via Sydney or Brisbane to Vancouver, then Air Canada/WestJet Vancouver-Calgary",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Scheduled winter shuttle (Tunnel49/Mountain Shuttle, set days) or private transfer/rental, approx 3.5 hrs via Crowsnest Pass",
+     "approx_total_time": "Approx 28-32 hrs door to door"
+    },
+    {
+     "label": "Closest airport via Cranbrook",
+     "airlines": "Air Canada via Vancouver and Calgary to Cranbrook",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Calgary (YYC) - Cranbrook (YXC)",
+     "gateway": "Cranbrook (YXC)",
+     "ground_transfer": "Shuttle/rental approx 1-1.25 hrs to Fernie; extra flight leg but shortest drive",
+     "approx_total_time": "Approx 29-33 hrs door to door"
+    },
+    {
+     "label": "Via Singapore/Tokyo to Calgary",
+     "airlines": "Singapore Airlines + Air Canada via Singapore (to late Jan 2027), or ANA Perth-Tokyo + Air Canada Tokyo-Vancouver, then to Calgary",
+     "route": "Perth (PER) - Singapore/Tokyo (SIN/HND) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Winter shuttle/private transfer approx 3.5 hrs",
+     "approx_total_time": "Approx 29-33 hrs door to door"
+    }
+   ]
+  },
+  "revelstoke": {
+   "best_months": "Mid-Jan to early Mar for deep, cold interior powder and full alpine access; Feb is prime. Early season can be thin up high despite big snowfall claims.",
+   "who_suits": "Advanced/expert riders chasing steep fall-line powder, trees and big vertical; heli/cat add-on dreamers. Beginners and cruisers will find the terrain and town quieter than Whistler/Banff.",
+   "routes": [
+    {
+     "label": "Via Kelowna (easiest)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then Air Canada/WestJet Vancouver-Kelowna",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Revelstoke Transfers shuttle approx 2.5-3 hrs (book ahead, winter roads)",
+     "approx_total_time": "Approx 28-32 hrs door to door"
+    },
+    {
+     "label": "Via Calgary + Powder Highway drive",
+     "airlines": "Air Canada/Qantas to Vancouver then Calgary",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Rental/private transfer approx 4.5-5 hrs via Banff, Lake Louise and Rogers Pass; best split with a Banff/Kicking Horse stop",
+     "approx_total_time": "Approx 29-34 hrs door to door (longer if overnighting en route)"
+    },
+    {
+     "label": "Via Tokyo",
+     "airlines": "ANA Perth-Tokyo + Air Canada Tokyo-Vancouver, then Vancouver-Kelowna",
+     "route": "Perth (PER) - Tokyo (HND/NRT) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Revelstoke Transfers shuttle approx 2.5-3 hrs",
+     "approx_total_time": "Approx 28-33 hrs door to door"
+    }
+   ]
+  },
+  "lake-louise": {
+   "best_months": "Feb to mid-Mar: coldest, driest Rockies snow is reliable and days lengthen; Jan is superb but can be brutally cold (-20C snaps). Season runs long into April.",
+   "who_suits": "Intermediates and advanced riders who want huge scenic bowls, chutes and groomers in Banff National Park; couples mixing riding with the lake/Banff town. Park pass and cold-weather kit essential.",
+   "routes": [
+    {
+     "label": "Via Calgary (standard)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then Air Canada/WestJet to Calgary",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Brewster Express coach approx 3.5 hrs via Banff, or rental/private approx 2.25 hrs",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    },
+    {
+     "label": "Via Singapore (to late Jan 2027)",
+     "airlines": "Singapore Airlines + Air Canada Singapore-Vancouver, then to Calgary",
+     "route": "Perth (PER) - Singapore (SIN) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Brewster Express/private transfer 2.25-3.5 hrs. Note: Air Canada Singapore-Vancouver non-stop ends late Jan 2027, so this routing is Dec 2026/early Jan 2027 only.",
+     "approx_total_time": "Approx 28-32 hrs door to door"
+    },
+    {
+     "label": "Via Tokyo/Hong Kong",
+     "airlines": "ANA via Tokyo or Cathay Pacific via Hong Kong to Vancouver, then to Calgary",
+     "route": "Perth (PER) - Tokyo/Hong Kong (HND/HKG) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Coach/private transfer to Lake Louise village or Banff base",
+     "approx_total_time": "Approx 28-32 hrs door to door"
+    }
+   ]
+  },
+  "sunshine-village": {
+   "best_months": "Feb-Mar for settled cold snow and the long season into May; Jan powder is dry but very cold and windy up top. Spring slush days arrive late Mar/Apr.",
+   "who_suits": "All levels basing in Banff town: high, cold, dry snow, big alpine bowls (Delirium Dive for experts with gear/partner) and easy Banff nightlife. Stay in Banff, ride the free ski bus up.",
+   "routes": [
+    {
+     "label": "Via Calgary (standard)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then to Calgary",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Banff Airporter/Brewster Express approx 2 hrs to Banff, then free Sunshine shuttle approx 20 mins to gondola base (or private direct approx 1.75-2 hrs)",
+     "approx_total_time": "Approx 27-30 hrs door to door"
+    },
+    {
+     "label": "Via Singapore (to late Jan 2027)",
+     "airlines": "Singapore Airlines + Air Canada to Vancouver, then Calgary",
+     "route": "Perth (PER) - Singapore (SIN) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Airport coach to Banff + free resort shuttle. Note: Air Canada Singapore-Vancouver non-stop ends late Jan 2027, so this routing is Dec 2026/early Jan 2027 only.",
+     "approx_total_time": "Approx 28-31 hrs door to door"
+    },
+    {
+     "label": "Via Tokyo",
+     "airlines": "ANA Perth-Tokyo + Air Canada Tokyo-Vancouver-Calgary",
+     "route": "Perth (PER) - Tokyo (HND/NRT) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Coach to Banff + free Sunshine shuttle",
+     "approx_total_time": "Approx 28-32 hrs door to door"
+    }
+   ]
+  },
+  "big-white": {
+   "best_months": "Late Jan-Feb for dry Okanagan powder and the snow ghosts in full coat; Dec can be foggy (the famous Big Whiteout) and Mar brings spring sun.",
+   "who_suits": "Families and intermediates: true ski-in/ski-out village, gentle cruisers, tree runs and night skiing. Experts use it as a relaxed base and chase powder days rather than steeps.",
+   "routes": [
+    {
+     "label": "Via Kelowna (easiest)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then Air Canada/WestJet Vancouver-Kelowna",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Big White airport shuttle approx 55 mins door to door",
+     "approx_total_time": "Approx 26-30 hrs door to door"
+    },
+    {
+     "label": "Via Singapore (to late Jan 2027)",
+     "airlines": "Singapore Airlines + Air Canada Singapore-Vancouver, then Kelowna",
+     "route": "Perth (PER) - Singapore (SIN) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Resort shuttle approx 55 mins. Note: Air Canada Singapore-Vancouver non-stop ends late Jan 2027, so this routing is Dec 2026/early Jan 2027 only.",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    },
+    {
+     "label": "Via Tokyo/Hong Kong",
+     "airlines": "ANA via Tokyo or Cathay Pacific via Hong Kong to Vancouver, then Kelowna",
+     "route": "Perth (PER) - Tokyo/Hong Kong (HND/HKG) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Resort shuttle approx 55 mins",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    }
+   ]
+  },
+  "sun-peaks": {
+   "best_months": "Late Jan-Feb for dry interior snow and quiet lifts; Mar for sun and spring groomers. One of Canada's driest, most reliable mid-season snowpacks.",
+   "who_suits": "Families and intermediates wanting Canada's second-biggest ski area without Whistler crowds: long groomers, glades and a compact ski-through village. Advanced riders get steeps off Tod/Burfield.",
+   "routes": [
+    {
+     "label": "Via Kamloops (closest)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then Air Canada Vancouver-Kamloops",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Kamloops (YKA)",
+     "gateway": "Kamloops (YKA)",
+     "ground_transfer": "Resort/airport shuttle approx 45-50 mins",
+     "approx_total_time": "Approx 26-30 hrs door to door"
+    },
+    {
+     "label": "Via Kelowna",
+     "airlines": "Air Canada/Qantas to Vancouver, then Vancouver-Kelowna",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Private/shared transfer approx 2.75 hrs; useful if combining SilverStar/Big White",
+     "approx_total_time": "Approx 28-32 hrs door to door"
+    },
+    {
+     "label": "Via Tokyo",
+     "airlines": "ANA Perth-Tokyo + Air Canada Tokyo-Vancouver-Kamloops",
+     "route": "Perth (PER) - Tokyo (HND/NRT) - Vancouver (YVR) - Kamloops (YKA)",
+     "gateway": "Kamloops (YKA)",
+     "ground_transfer": "Shuttle approx 45-50 mins",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    }
+   ]
+  },
+  "kicking-horse": {
+   "best_months": "Late Jan-Feb once the alpine bowls and chutes fill in; Mar keeps a deep base with better light. Early season coverage on the steep stuff can be bony.",
+   "who_suits": "Advanced/expert riders: one huge gondola, 1,260m vertical, chutes and bowls above Golden. Intermediates have limited mid-mountain cruising; beginners are better at Panorama/Banff.",
+   "routes": [
+    {
+     "label": "Via Calgary (standard)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then to Calgary",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Golden Shuttle daily winter service or private/rental approx 2.75-3 hrs via Banff/Lake Louise",
+     "approx_total_time": "Approx 28-32 hrs door to door"
+    },
+    {
+     "label": "Via Singapore/Tokyo to Calgary",
+     "airlines": "Singapore Airlines + Air Canada (Singapore leg ends late Jan 2027) or ANA via Tokyo, then Vancouver-Calgary",
+     "route": "Perth (PER) - Singapore/Tokyo (SIN/HND) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Golden Shuttle/private transfer approx 3 hrs",
+     "approx_total_time": "Approx 29-33 hrs door to door"
+    },
+    {
+     "label": "Powder Highway combo via Kelowna",
+     "airlines": "Air Canada to Vancouver then Kelowna, ride Revelstoke first",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Shuttle to Revelstoke approx 3 hrs, then approx 2 hrs drive Revelstoke-Golden after a few days; not a same-day transfer",
+     "approx_total_time": "Approx 28-32 hrs to Revelstoke, Kicking Horse as second stop"
+    }
+   ]
+  },
+  "silverstar": {
+   "best_months": "Late Jan-Feb for dry snow, rime-coated trees and quiet midweeks; Mar spring groomers. Very reliable Okanagan snowpack.",
+   "who_suits": "Families and intermediates: colourful ski-in village, long cruisers, excellent glades (Putnam Creek for advanced) and Nordic/tube extras. Easy pairing with Big White.",
+   "routes": [
+    {
+     "label": "Via Kelowna (easiest)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then Vancouver-Kelowna",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Airport shuttle/private transfer approx 50-55 mins via Vernon",
+     "approx_total_time": "Approx 26-30 hrs door to door"
+    },
+    {
+     "label": "Via Singapore (to late Jan 2027)",
+     "airlines": "Singapore Airlines + Air Canada Singapore-Vancouver-Kelowna",
+     "route": "Perth (PER) - Singapore (SIN) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Shuttle approx 55 mins. Note: Air Canada Singapore-Vancouver non-stop ends late Jan 2027, so this routing is Dec 2026/early Jan 2027 only.",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    },
+    {
+     "label": "Via Tokyo/Hong Kong",
+     "airlines": "ANA via Tokyo or Cathay Pacific via Hong Kong to Vancouver, then Kelowna",
+     "route": "Perth (PER) - Tokyo/Hong Kong (HND/HKG) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Shuttle approx 55 mins",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    }
+   ]
+  },
+  "panorama": {
+   "best_months": "Feb-Mar: cold, dry Purcell snow, Taynton Bowl fully in, and long sunny spring days; Jan is cold with a building base.",
+   "who_suits": "Families and intermediates wanting a self-contained slope-side village, hot pools and huge vertical without Banff crowds; advanced riders lap Taynton Bowl/Monster X cat terrain.",
+   "routes": [
+    {
+     "label": "Via Calgary (standard)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then to Calgary",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Private transfer/rental approx 3.5 hrs via Banff/Radium Hot Springs (no regular scheduled airport shuttle; book private)",
+     "approx_total_time": "Approx 28-32 hrs door to door"
+    },
+    {
+     "label": "Via Cranbrook",
+     "airlines": "Air Canada via Vancouver/Calgary to Cranbrook",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Calgary (YYC) - Cranbrook (YXC)",
+     "gateway": "Cranbrook (YXC)",
+     "ground_transfer": "Private transfer/rental approx 2 hrs via Invermere; pairs well with Fernie",
+     "approx_total_time": "Approx 29-33 hrs door to door"
+    },
+    {
+     "label": "Via Tokyo to Calgary",
+     "airlines": "ANA Perth-Tokyo + Air Canada Tokyo-Vancouver-Calgary",
+     "route": "Perth (PER) - Tokyo (HND/NRT) - Vancouver (YVR) - Calgary (YYC)",
+     "gateway": "Calgary (YYC)",
+     "ground_transfer": "Private transfer approx 3.5 hrs",
+     "approx_total_time": "Approx 29-33 hrs door to door"
+    }
+   ]
+  },
+  "whitewater": {
+   "best_months": "Late Jan-Feb for deep Kootenay powder (some of BC's snowiest); Mar keeps storm cycles with longer days. Small hill, huge snowfall.",
+   "who_suits": "Powder purists and advanced riders who want Nelson's food/music scene, steep trees and backcountry gates over resort polish. Limited beginner terrain; base in Nelson, shuttle/drive 20 mins up.",
+   "routes": [
+    {
+     "label": "Via Castlegar (closest)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then Air Canada Vancouver-Castlegar",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Castlegar (YCG)",
+     "gateway": "Castlegar / West Kootenay (YCG)",
+     "ground_transfer": "Pre-booked shuttle/taxi approx 35 mins to Nelson, then resort shuttle/drive approx 20 mins to Whitewater. Castlegar is fog-prone: build buffer",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    },
+    {
+     "label": "Via Kelowna + drive",
+     "airlines": "Air Canada to Vancouver then Kelowna",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Rental/private approx 4 hrs to Nelson; reliable backup when Castlegar flights cancel",
+     "approx_total_time": "Approx 29-33 hrs door to door"
+    },
+    {
+     "label": "Via Tokyo to Castlegar",
+     "airlines": "ANA Perth-Tokyo + Air Canada Tokyo-Vancouver-Castlegar",
+     "route": "Perth (PER) - Tokyo (HND/NRT) - Vancouver (YVR) - Castlegar (YCG)",
+     "gateway": "Castlegar (YCG)",
+     "ground_transfer": "Shuttle to Nelson approx 35 mins + 20 mins to hill",
+     "approx_total_time": "Approx 28-32 hrs door to door"
+    }
+   ]
+  },
+  "red-mountain": {
+   "best_months": "Late Jan-Feb for cold Kootenay powder across Granite/Red/Grey mountains; early Mar for base depth plus Rossland spring sun.",
+   "who_suits": "Advanced/intermediate riders who love glades, steeps and a genuine ski town (Rossland) with cat skiing nearby. Families who ski hard; limited luxury/village scene.",
+   "routes": [
+    {
+     "label": "Via Castlegar (closest)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then Vancouver-Castlegar",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Castlegar (YCG)",
+     "gateway": "Castlegar / West Kootenay (YCG)",
+     "ground_transfer": "Pre-booked shuttle approx 45 mins to Rossland/RED. Fog delays possible at YCG",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    },
+    {
+     "label": "Via Kelowna + drive",
+     "airlines": "Air Canada to Vancouver then Kelowna",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Kelowna (YLW)",
+     "gateway": "Kelowna (YLW)",
+     "ground_transfer": "Rental/private approx 3.5 hrs to Rossland; combine with Whitewater (approx 1 hr apart)",
+     "approx_total_time": "Approx 29-33 hrs door to door"
+    },
+    {
+     "label": "Via Trail",
+     "airlines": "Air Canada/Qantas to Vancouver, then Pacific Coastal Vancouver-Trail",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Trail (YZZ)",
+     "gateway": "Trail (YZZ)",
+     "ground_transfer": "Shuttle/taxi approx 20 mins to Rossland/RED; small-aircraft baggage limits, check board bags",
+     "approx_total_time": "Approx 27-32 hrs door to door"
+    }
+   ]
+  },
+  "mount-washington": {
+   "best_months": "Late Jan-Feb for Vancouver Island storm snow; Mar for spring laps and ocean views. Coastal snowpack is deep but can turn wet in mild spells.",
+   "who_suits": "Families and intermediates already touring Vancouver Island/Victoria, or riders wanting a quieter, cheaper-feeling BC hill with big storm days. Not a standalone destination for most Perth trips.",
+   "routes": [
+    {
+     "label": "Via Comox (easiest)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then Air Canada/WestJet Vancouver-Comox",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Comox (YQQ)",
+     "gateway": "Comox Valley (YQQ)",
+     "ground_transfer": "Private transfer/rental approx 35-45 mins up Strathcona Parkway; resort shuttle serves Comox Valley towns",
+     "approx_total_time": "Approx 26-30 hrs door to door"
+    },
+    {
+     "label": "Via Calgary-Comox",
+     "airlines": "Air Canada via Vancouver to Calgary, then Calgary-Comox",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Calgary (YYC) - Comox (YQQ)",
+     "gateway": "Comox Valley (YQQ)",
+     "ground_transfer": "Transfer approx 40 mins; only worth it if combining a Rockies leg first",
+     "approx_total_time": "Approx 29-34 hrs door to door"
+    },
+    {
+     "label": "Ferry + drive via Nanaimo",
+     "airlines": "Qantas/Air Canada to Vancouver, BC Ferries Horseshoe Bay-Departure Bay (Nanaimo)",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR), ferry to Nanaimo",
+     "gateway": "Vancouver (YVR) + Nanaimo ferry",
+     "ground_transfer": "Ferry approx 1 hr 40 mins + drive approx 1.5 hrs to Mount Washington; scenic but slowest with gear",
+     "approx_total_time": "Approx 28-33 hrs door to door"
+    }
+   ]
+  },
+  "tremblant": {
+   "best_months": "Late Jan-Feb for the coldest, most reliable eastern snow; Mar for spring sun and softer groomers. Jan cold snaps and icy steeps are part of the deal.",
+   "who_suits": "Families and intermediates wanting a pedestrian Euro-style village, French-Canadian food and Montreal add-on; groomer/carving riders. Powder chasers should stay west.",
+   "routes": [
+    {
+     "label": "Via Montreal (standard)",
+     "airlines": "Qantas/Air Canada via Sydney/Brisbane to Vancouver, then Air Canada Vancouver-Montreal",
+     "route": "Perth (PER) - Sydney/Brisbane (SYD/BNE) - Vancouver (YVR) - Montreal (YUL)",
+     "gateway": "Montreal-Trudeau (YUL)",
+     "ground_transfer": "Seasonal direct resort shuttle (Thu-Sun, mid-Dec to early Apr, limited departures) approx 2 hrs, or private/rental approx 1.5-2 hrs",
+     "approx_total_time": "Approx 30-34 hrs door to door"
+    },
+    {
+     "label": "Via Toronto + Montreal",
+     "airlines": "Air Canada via Vancouver to Toronto, then Toronto-Montreal (or VIA Rail downtown)",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Toronto (YYZ) - Montreal (YUL)",
+     "gateway": "Montreal-Trudeau (YUL)",
+     "ground_transfer": "Resort shuttle/private approx 2 hrs; good if adding Toronto/Niagara",
+     "approx_total_time": "Approx 31-35 hrs door to door"
+    },
+    {
+     "label": "Via Toronto + Mont-Tremblant airport (seasonal)",
+     "airlines": "Air Canada to Toronto, then Porter seasonal Toronto Billy Bishop-Mont-Tremblant (weekly winter service)",
+     "route": "Perth (PER) - Sydney (SYD) - Vancouver (YVR) - Toronto (YYZ/YTZ) - Mont-Tremblant (YTM)",
+     "gateway": "Mont-Tremblant (YTM)",
+     "ground_transfer": "Pre-booked shuttle approx 35 mins to village; weekly frequency means it rarely lines up from Perth",
+     "approx_total_time": "Approx 31-36 hrs door to door"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "country": "NZ",
+ "generated": "2026-12-28",
+ "asset_dir": "build/shopify/assets/resort-nz",
+ "spec": "Trail map/webcam: max 800px wide WebP q70 (lower q only to stay <80KB). Logo: PNG max 800px wide, transparent where source allows. All from official resort sites/CDNs/embeds; fallbacks noted per item.",
+ "resorts": {
+  "cardrona": {
+   "name": "Cardrona",
+   "trailmap": {
+    "file": "fsw-cardrona-trailmap.webp",
+    "source_url": "https://images.ctfassets.net/2atbvuhykqrn/3Qt5U84xf6cWPwC4TfoCX8/bdba29ff63d6df2660609a5c5aa64893/W26-Cardrona-NewTrailMap-Artwork.webp",
+    "width": 800,
+    "height": 539,
+    "bytes": 76626,
+    "quality": 60
+   },
+   "logo": {
+    "file": "fsw-cardrona-logo.png",
+    "source_url": "https://images.ctfassets.net/2atbvuhykqrn/3Zm9YPkvyfqAjYKA4nczaV/a84c5233df0dfb76b5157bb9f894e04f/DualBranding-StackedLogo-noline-Red-246px_x_128px.svg",
+    "width": 600,
+    "height": 624,
+    "bytes": 25545,
+    "note": "Cropped half of official Cardrona & Treble Cone dual-branding stacked logo (red)."
+   },
+   "webcam": {
+    "file": "fsw-cardrona-webcam.webp",
+    "source_url": "https://webcams.cardrona.com/webcams/image?view=1",
+    "width": 800,
+    "height": 450,
+    "bytes": 19498,
+    "quality": 70
+   }
+  },
+  "treble-cone": {
+   "name": "Treble Cone",
+   "trailmap": {
+    "file": "fsw-treble-cone-trailmap.webp",
+    "source_url": "https://images.ctfassets.net/2atbvuhykqrn/9Scv06t6FzR2yZm0qylCE/d13b3dfa8c2177abd2d18952c0e2b59c/W24-Mountains_Maps_Imagery_TC.webp",
+    "width": 800,
+    "height": 539,
+    "bytes": 65024,
+    "quality": 70
+   },
+   "logo": {
+    "file": "fsw-treble-cone-logo.png",
+    "source_url": "https://images.ctfassets.net/2atbvuhykqrn/3Zm9YPkvyfqAjYKA4nczaV/a84c5233df0dfb76b5157bb9f894e04f/DualBranding-StackedLogo-noline-Red-246px_x_128px.svg",
+    "width": 600,
+    "height": 624,
+    "bytes": 19387,
+    "note": "Cropped half of official Cardrona & Treble Cone dual-branding stacked logo (red)."
+   },
+   "webcam": {
+    "file": "fsw-treble-cone-webcam.webp",
+    "source_url": "https://webcams.cardrona.com/webcams/image?view=4",
+    "width": 800,
+    "height": 450,
+    "bytes": 53542,
+    "quality": 70
+   }
+  },
+  "coronet-peak": {
+   "name": "Coronet Peak",
+   "trailmap": {
+    "file": "fsw-coronet-peak-trailmap.webp",
+    "source_url": "https://cdn.prod.website-files.com/69d83bba1fb7149e2578fd8b/6a2f836e278a501dda44c4b9_coronet-peak-trail-map-2026.jpeg",
+    "width": 800,
+    "height": 500,
+    "bytes": 59774,
+    "quality": 70
+   },
+   "logo": {
+    "file": "fsw-coronet-peak-logo.png",
+    "source_url": "https://cdn.prod.website-files.com/69d83bba1fb7149e2578fd8b/69dc50773d070eae76c52bd3_coronet-text.svg",
+    "width": 794,
+    "height": 379,
+    "bytes": 34304,
+    "note": "Dark-blue wordmark on transparent (light backgrounds)."
+   },
+   "webcam": {
+    "file": "fsw-coronet-peak-webcam.webp",
+    "source_url": "https://cdn.prod.website-files.com/69d83bba1fb7149e2578fd8b/6a1f43a9fd9d161a39ac15d7_first-tracks.jpg",
+    "width": 800,
+    "height": 462,
+    "bytes": 19096,
+    "quality": 70,
+    "note": "FALLBACK (not a webcam): official NZSki webcam JSON listed current stills but image files returned 404 on the official Azure host at fetch (28 Dec 2026, summer). Official mountain-info hero photo used until feed files resolve."
+   }
+  },
+  "the-remarkables": {
+   "name": "The Remarkables",
+   "trailmap": {
+    "file": "fsw-the-remarkables-trailmap.webp",
+    "source_url": "https://cdn.prod.website-files.com/69f122bc870708d57935b25d/6a5d5db0dfaf827d528dd834_re-terrain-map-2026.jpeg",
+    "width": 800,
+    "height": 524,
+    "bytes": 50626,
+    "quality": 70
+   },
+   "logo": {
+    "file": "fsw-the-remarkables-logo.png",
+    "source_url": "https://cdn.prod.website-files.com/69f122bc870708d57935b25d/69f122bc870708d57935be92_bc42223aae29a71007f9366071f5bdf9_cp-logo-text.svg",
+    "width": 798,
+    "height": 92,
+    "bytes": 12117,
+    "note": "Black wordmark on transparent (light backgrounds); official nav text file."
+   },
+   "webcam": {
+    "file": "fsw-the-remarkables-webcam.webp",
+    "source_url": "https://cdn.prod.website-files.com/69f122bc870708d57935b25d/6a692fbb926a2aeff6126864_roland-jump-remarkables.jpeg",
+    "width": 800,
+    "height": 414,
+    "bytes": 26750,
+    "quality": 70,
+    "note": "FALLBACK (not a webcam): official NZSki webcam JSON listed current stills but image files returned 404 on the official Azure host at fetch (28 Dec 2026, summer). Official mountain-info hero photo used until feed files resolve."
+   }
+  },
+  "mt-hutt": {
+   "name": "Mt Hutt",
+   "trailmap": {
+    "file": "fsw-mt-hutt-trailmap.webp",
+    "source_url": "https://cdn.prod.website-files.com/695d64b1a2835538730848d1/6a418f33988b4ffd98f55cde_mh-trail-map-2026-image.jpg",
+    "width": 800,
+    "height": 619,
+    "bytes": 76358,
+    "quality": 70
+   },
+   "logo": {
+    "file": "fsw-mt-hutt-logo.png",
+    "source_url": "https://cdn.prod.website-files.com/695d64b1a2835538730848d1/69ae2df609f4926e7d0e098f_MH.svg + https://cdn.prod.website-files.com/695d64b1a2835538730848d1/69ae2dfd0871850c5606d873_MountHutt.svg",
+    "width": 800,
+    "height": 121,
+    "bytes": 12276,
+    "note": "Official nav icon + wordmark SVGs composited side by side (black on transparent)."
+   },
+   "webcam": {
+    "file": "fsw-mt-hutt-webcam.webp",
+    "source_url": "https://cdn.prod.website-files.com/695d64b1a2835538730848d1/69bb2780797e29083bd8dbfa_mh-skiers-on-top-of-mountain-looking-at-view-hero-new.jpg",
+    "width": 800,
+    "height": 505,
+    "bytes": 27016,
+    "quality": 70,
+    "note": "FALLBACK (not a webcam): official NZSki webcam JSON listed current stills but image files returned 404 on the official Azure host at fetch (28 Dec 2026, summer). Official homepage hero photo used until feed files resolve."
+   }
+  },
+  "whakapapa": {
+   "name": "Whakapapa",
+   "trailmap": {
+    "file": "fsw-whakapapa-trailmap.webp",
+    "source_url": "https://media.whakapapa.com/Whakapapa_Winter_Map_2026_d17a081a1a.pdf",
+    "width": 800,
+    "height": 565,
+    "bytes": 76348,
+    "quality": 60,
+    "note": "Rendered page 1 of official PDF at 150dpi, resized to 800px."
+   },
+   "logo": {
+    "file": "fsw-whakapapa-logo.png",
+    "source_url": "https://media.whakapapa.com/whakapapa_white_ea353da2a6.svg",
+    "width": 728,
+    "height": 535,
+    "bytes": 27081,
+    "note": "White logo on transparent (dark backgrounds only)."
+   },
+   "webcam": {
+    "file": "fsw-whakapapa-webcam.webp",
+    "source_url": "https://cams.whakapapa.com/thepinnacles/latest.webp",
+    "width": 800,
+    "height": 450,
+    "bytes": 49778,
+    "quality": 70
+   }
+  },
+  "turoa": {
+   "name": "Tūroa",
+   "trailmap": {
+    "file": "fsw-turoa-trailmap.webp",
+    "source_url": "https://cdn.prod.website-files.com/675620667fa59365e2542403/67ef47f92dab62e59433128b_Tu%CC%84roa-Trail-Map-2025-Digital-WEB2.jpg",
+    "width": 800,
+    "height": 565,
+    "bytes": 69366,
+    "quality": 70
+   },
+   "logo": {
+    "file": "fsw-turoa-logo.png",
+    "source_url": "https://cdn.prod.website-files.com/6819717f0791d11ac2d85fd1/6819717f0791d11ac2d860d3_logo.avif",
+    "width": 226,
+    "height": 222,
+    "bytes": 15157,
+    "note": "Official nav logo (AVIF) converted to PNG; turquoise square."
+   },
+   "webcam": {
+    "file": "fsw-turoa-webcam.webp",
+    "source_url": "https://s127.ipcamlive.com/streams/7fszsgyh4dznjdcxe/snapshot.jpg",
+    "width": 800,
+    "height": 600,
+    "bytes": 15674,
+    "quality": 70,
+    "note": "Mountain View camera snapshot via official ipcamlive embed on pureturoa.nz/webcams (alias 6836870069b7a)."
+   }
+  },
+  "craigieburn": {
+   "name": "Craigieburn",
+   "trailmap": null,
+   "logo": {
+    "file": "fsw-craigieburn-logo.png",
+    "source_url": "https://cdn.prod.website-files.com/62160264abd61e574c7461aa/623d2da7cb45940c6d0b2267_Craigieburn_white_logo-01.svg",
+    "width": 768,
+    "height": 157,
+    "bytes": 24360,
+    "note": "White wordmark + red shield on transparent (dark backgrounds)."
+   },
+   "webcam": {
+    "file": "fsw-craigieburn-webcam.webp",
+    "source_url": "https://web.archive.org/web/20260204200132id_/https://booking.craigieburn.co.nz/Webcam/Tow/image.jpg",
+    "width": 800,
+    "height": 450,
+    "bytes": 74584,
+    "quality": 60,
+    "note": "FALLBACK: official Tow Line webcam host (booking.craigieburn.co.nz) unreachable with expired TLS cert at fetch; this is the archived official webcam still from 4 Feb 2026 (summer). Refresh in season."
+   },
+   "trailmap_fallback": "No official trail-map image linked from resort_links.json (null) and none found on official site at fetch; left null rather than using a third-party map."
+  },
+  "porters": {
+   "name": "Porters",
+   "trailmap": {
+    "file": "fsw-porters-trailmap.webp",
+    "source_url": "https://portersalpineresort.com/wp-content/uploads/2023/07/Porters-Heights_pistemap_full-scaled-1.jpg",
+    "width": 800,
+    "height": 505,
+    "bytes": 50972,
+    "quality": 70
+   },
+   "logo": {
+    "file": "fsw-porters-logo.png",
+    "source_url": "https://portersalpineresort.com/wp-content/themes/beckandcaul2023/img/logo.svg",
+    "width": 800,
+    "height": 186,
+    "bytes": 24130,
+    "note": "Blue wordmark with white mountain cut-out on transparent."
+   },
+   "webcam": {
+    "file": "fsw-porters-webcam.webp",
+    "source_url": "https://portersalpineresort.com/wp-content/uploads/2023/07/Mask-Group-13-1-1.jpg",
+    "width": 800,
+    "height": 305,
+    "bytes": 25148,
+    "quality": 70,
+    "note": "FALLBACK (not a webcam): official webcam host webcams.trustit.nz closed connections (empty reply) at fetch. Official site mountain photo used until webcam host resolves."
+   }
+  },
+  "ohau": {
+   "name": "Ōhau",
+   "trailmap": null,
+   "logo": {
+    "file": "fsw-ohau-logo.png",
+    "source_url": "https://www.ohau.co.nz/_resources/themes/ohau/images/logo.svg",
+    "width": 800,
+    "height": 315,
+    "bytes": 12317,
+    "note": "White wordmark on transparent (dark backgrounds only)."
+   },
+   "webcam": {
+    "file": "fsw-ohau-webcam.webp",
+    "source_url": "https://www.ohau.co.nz/assets/webcams/cam4/cam4_261111-1515.jpg",
+    "width": 800,
+    "height": 450,
+    "bytes": 9226,
+    "quality": 70,
+    "note": "Latest still on official webcams page at fetch time; EXIF/filename 11 Nov 2026 (summer, field closed) - stale off-season still."
+   },
+   "trailmap_fallback": "No official trail-map image linked from resort_links.json (null) and none found on official site at fetch; left null rather than using a third-party map."
+  }
+ }
+}

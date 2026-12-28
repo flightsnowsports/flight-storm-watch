@@ -1,0 +1,422 @@
+{
+  "niseko": {
+    "best_months": "Late Dec–Feb for deepest powder; March for longer days and spring snow",
+    "who_suits": "First Japan trip, powder chasers, groups wanting English-friendly village, dining and nightlife",
+    "routes": [
+      {
+        "label": "Via Hong Kong (one stop)",
+        "airlines": "Cathay Pacific",
+        "route": "Perth (PER) – Hong Kong (HKG) – Sapporo New Chitose (CTS)",
+        "gateway": "Sapporo New Chitose (CTS)",
+        "ground_transfer": "Pre-booked ski bus New Chitose–Hirafu about 2.5–2.75 hrs (Hokkaido Resort Liner, book ahead); private transfer about 2 hrs",
+        "approx_total_time": "16.5–18.5 hrs Perth to resort"
+      },
+      {
+        "label": "Via Tokyo (direct Perth–Tokyo)",
+        "airlines": "ANA",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop, then domestic Narita – Sapporo New Chitose (CTS)",
+        "gateway": "Sapporo New Chitose (CTS) via Tokyo Narita",
+        "ground_transfer": "Pre-booked ski bus New Chitose–Hirafu about 2.5–2.75 hrs (Hokkaido Resort Liner, book ahead); private transfer about 2 hrs",
+        "approx_total_time": "16–18.5 hrs"
+      },
+      {
+        "label": "Via Singapore (one stop, seasonal)",
+        "airlines": "Singapore Airlines",
+        "route": "Perth (PER) – Singapore (SIN) – Sapporo New Chitose (CTS) (Singapore–Chitose operates in winter schedule; layovers can be long)",
+        "gateway": "Sapporo New Chitose (CTS)",
+        "ground_transfer": "Pre-booked ski bus New Chitose–Hirafu about 2.5–2.75 hrs (Hokkaido Resort Liner, book ahead); private transfer about 2 hrs",
+        "approx_total_time": "18.5–24 hrs (layover dependent)"
+      }
+    ]
+  },
+  "rusutsu": {
+    "best_months": "Jan–Feb peak powder; late Dec and March also reliable",
+    "who_suits": "Powder and tree-skiing fans, families wanting a self-contained resort, Niseko day-trip alternative",
+    "routes": [
+      {
+        "label": "Via Hong Kong (one stop)",
+        "airlines": "Cathay Pacific",
+        "route": "Perth (PER) – Hong Kong (HKG) – Sapporo New Chitose (CTS)",
+        "gateway": "Sapporo New Chitose (CTS)",
+        "ground_transfer": "Pre-booked bus New Chitose–Rusutsu about 2 hrs (BIGRUNS / Hokkaido Resort Liner); car about 1.5 hrs",
+        "approx_total_time": "16–17.5 hrs Perth to resort"
+      },
+      {
+        "label": "Via Tokyo (direct Perth–Tokyo)",
+        "airlines": "ANA",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop, then domestic Narita – Sapporo New Chitose (CTS)",
+        "gateway": "Sapporo New Chitose (CTS) via Tokyo Narita",
+        "ground_transfer": "Pre-booked bus New Chitose–Rusutsu about 2 hrs (BIGRUNS / Hokkaido Resort Liner); car about 1.5 hrs",
+        "approx_total_time": "15.5–17.5 hrs"
+      },
+      {
+        "label": "Via Singapore (one stop, seasonal)",
+        "airlines": "Singapore Airlines",
+        "route": "Perth (PER) – Singapore (SIN) – Sapporo New Chitose (CTS) (Singapore–Chitose operates in winter schedule; layovers can be long)",
+        "gateway": "Sapporo New Chitose (CTS)",
+        "ground_transfer": "Pre-booked bus New Chitose–Rusutsu about 2 hrs (BIGRUNS / Hokkaido Resort Liner); car about 1.5 hrs",
+        "approx_total_time": "18–23 hrs (layover dependent)"
+      }
+    ]
+  },
+  "furano": {
+    "best_months": "Jan–Feb coldest/driest snow; March sunnier",
+    "who_suits": "Families and intermediates, quieter Hokkaido base with a real town, groomer + powder mix",
+    "routes": [
+      {
+        "label": "Via Hong Kong (one stop)",
+        "airlines": "Cathay Pacific",
+        "route": "Perth (PER) – Hong Kong (HKG) – Sapporo New Chitose (CTS)",
+        "gateway": "Sapporo New Chitose (CTS)",
+        "ground_transfer": "Pre-booked ski bus New Chitose–Furano about 2.25–3 hrs; or JR via Sapporo/Asahikawa (slower)",
+        "approx_total_time": "16.5–18.5 hrs Perth to resort"
+      },
+      {
+        "label": "Via Tokyo (direct Perth–Tokyo)",
+        "airlines": "ANA",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop, then domestic Narita – Sapporo New Chitose (CTS)",
+        "gateway": "Sapporo New Chitose (CTS) via Tokyo Narita",
+        "ground_transfer": "Pre-booked ski bus New Chitose–Furano about 2.25–3 hrs; or JR via Sapporo/Asahikawa (slower)",
+        "approx_total_time": "15.5–18 hrs"
+      },
+      {
+        "label": "Via Singapore (one stop, seasonal)",
+        "airlines": "Singapore Airlines",
+        "route": "Perth (PER) – Singapore (SIN) – Sapporo New Chitose (CTS) (Singapore–Chitose operates in winter schedule; layovers can be long)",
+        "gateway": "Sapporo New Chitose (CTS)",
+        "ground_transfer": "Pre-booked ski bus New Chitose–Furano about 2.25–3 hrs; or JR via Sapporo/Asahikawa (slower)",
+        "approx_total_time": "18.5–24 hrs (layover dependent)"
+      }
+    ]
+  },
+  "kiroro": {
+    "best_months": "Dec–Feb (very snowy, close to coast); March spring",
+    "who_suits": "Powder hunters wanting big snowfall near Sapporo/Otaru, couples, short stays",
+    "routes": [
+      {
+        "label": "Via Hong Kong (one stop)",
+        "airlines": "Cathay Pacific",
+        "route": "Perth (PER) – Hong Kong (HKG) – Sapporo New Chitose (CTS)",
+        "gateway": "Sapporo New Chitose (CTS)",
+        "ground_transfer": "No direct airport bus: JR New Chitose–Otaru/Otaru-Chikko then taxi/bus about 40 mins, total about 2.5–3 hrs; or Sapporo–Kiroro liner bus about 1.5 hrs",
+        "approx_total_time": "17–19 hrs Perth to resort"
+      },
+      {
+        "label": "Via Tokyo (direct Perth–Tokyo)",
+        "airlines": "ANA",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop, then domestic Narita – Sapporo New Chitose (CTS)",
+        "gateway": "Sapporo New Chitose (CTS) via Tokyo Narita",
+        "ground_transfer": "No direct airport bus: JR New Chitose–Otaru/Otaru-Chikko then taxi/bus about 40 mins, total about 2.5–3 hrs; or Sapporo–Kiroro liner bus about 1.5 hrs",
+        "approx_total_time": "16–18.5 hrs"
+      },
+      {
+        "label": "Via Singapore (one stop, seasonal)",
+        "airlines": "Singapore Airlines",
+        "route": "Perth (PER) – Singapore (SIN) – Sapporo New Chitose (CTS) (Singapore–Chitose operates in winter schedule; layovers can be long)",
+        "gateway": "Sapporo New Chitose (CTS)",
+        "ground_transfer": "No direct airport bus: JR New Chitose–Otaru/Otaru-Chikko then taxi/bus about 40 mins, total about 2.5–3 hrs; or Sapporo–Kiroro liner bus about 1.5 hrs",
+        "approx_total_time": "19–24 hrs (layover dependent)"
+      }
+    ]
+  },
+  "tomamu": {
+    "best_months": "Jan–Feb for dry inland snow and Ice Village; Dec–March season",
+    "who_suits": "Families, resort-stay travellers, beginners/intermediates wanting ski-in/ski-out hotels and activities",
+    "routes": [
+      {
+        "label": "Via Hong Kong (one stop)",
+        "airlines": "Cathay Pacific",
+        "route": "Perth (PER) – Hong Kong (HKG) – Sapporo New Chitose (CTS)",
+        "gateway": "Sapporo New Chitose (CTS)",
+        "ground_transfer": "JR limited express Minami-Chitose (one stop from airport)–Tomamu about 1 hr 10 mins plus free hotel shuttle; or ski bus about 2 hrs",
+        "approx_total_time": "15.5–17 hrs Perth to resort"
+      },
+      {
+        "label": "Via Tokyo (direct Perth–Tokyo)",
+        "airlines": "ANA",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop, then domestic Narita – Sapporo New Chitose (CTS)",
+        "gateway": "Sapporo New Chitose (CTS) via Tokyo Narita",
+        "ground_transfer": "JR limited express Minami-Chitose (one stop from airport)–Tomamu about 1 hr 10 mins plus free hotel shuttle; or ski bus about 2 hrs",
+        "approx_total_time": "15–17 hrs"
+      },
+      {
+        "label": "Via Singapore (one stop, seasonal)",
+        "airlines": "Singapore Airlines",
+        "route": "Perth (PER) – Singapore (SIN) – Sapporo New Chitose (CTS) (Singapore–Chitose operates in winter schedule; layovers can be long)",
+        "gateway": "Sapporo New Chitose (CTS)",
+        "ground_transfer": "JR limited express Minami-Chitose (one stop from airport)–Tomamu about 1 hr 10 mins plus free hotel shuttle; or ski bus about 2 hrs",
+        "approx_total_time": "17.5–22 hrs (layover dependent)"
+      }
+    ]
+  },
+  "hakuba": {
+    "best_months": "Jan–Feb best snow; late Dec–March season, March for spring corn",
+    "who_suits": "Strong intermediates/advanced wanting alpine terrain and variety across 10 resorts, nightlife, Tokyo combo trips",
+    "routes": [
+      {
+        "label": "Direct Perth–Tokyo + Shinkansen",
+        "airlines": "ANA (+ JR East)",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop (daily 25 Oct 2026–27 Mar 2027), Narita Express to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Narita (NRT)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Nagano about 1 hr 20 mins, then Alpico express bus to Hakuba/Happo about 70 mins (about 3 hrs Tokyo to resort)",
+        "approx_total_time": "14.5–16 hrs Perth to resort"
+      },
+      {
+        "label": "Via Hong Kong to Haneda + Shinkansen",
+        "airlines": "Cathay Pacific (+ JR East)",
+        "route": "Perth (PER) – Hong Kong (HKG) – Tokyo Haneda (HND), train to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Nagano about 1 hr 20 mins, then Alpico express bus to Hakuba/Happo about 70 mins (about 3 hrs Tokyo to resort)",
+        "approx_total_time": "16–17.5 hrs"
+      },
+      {
+        "label": "Via Sydney + Shinkansen",
+        "airlines": "Qantas / Japan Airlines (+ JR East)",
+        "route": "Perth (PER) – Sydney (SYD) – Tokyo Haneda (HND) (Qantas and JAL fly Sydney–Haneda; Melbourne–Narita also exists), then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Nagano about 1 hr 20 mins, then Alpico express bus to Hakuba/Happo about 70 mins (about 3 hrs Tokyo to resort)",
+        "approx_total_time": "18.5–20.5 hrs"
+      }
+    ]
+  },
+  "nozawa-onsen": {
+    "best_months": "Jan–Feb powder; March spring, village onsen year-round",
+    "who_suits": "Couples and culture-first skiers, traditional onsen village, intermediates who like trees",
+    "routes": [
+      {
+        "label": "Direct Perth–Tokyo + Shinkansen",
+        "airlines": "ANA (+ JR East)",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop (daily 25 Oct 2026–27 Mar 2027), Narita Express to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Narita (NRT)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Iiyama about 1 hr 40 mins, then Nozawa Onsen Liner bus about 25 mins (about 2.25 hrs Tokyo to resort)",
+        "approx_total_time": "13.5–15 hrs Perth to resort"
+      },
+      {
+        "label": "Via Hong Kong to Haneda + Shinkansen",
+        "airlines": "Cathay Pacific (+ JR East)",
+        "route": "Perth (PER) – Hong Kong (HKG) – Tokyo Haneda (HND), train to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Iiyama about 1 hr 40 mins, then Nozawa Onsen Liner bus about 25 mins (about 2.25 hrs Tokyo to resort)",
+        "approx_total_time": "15–16.5 hrs"
+      },
+      {
+        "label": "Via Sydney + Shinkansen",
+        "airlines": "Qantas / Japan Airlines (+ JR East)",
+        "route": "Perth (PER) – Sydney (SYD) – Tokyo Haneda (HND) (Qantas and JAL fly Sydney–Haneda; Melbourne–Narita also exists), then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Iiyama about 1 hr 40 mins, then Nozawa Onsen Liner bus about 25 mins (about 2.25 hrs Tokyo to resort)",
+        "approx_total_time": "17.5–19.5 hrs"
+      }
+    ]
+  },
+  "myoko": {
+    "best_months": "Jan–Feb deepest snow (one of Japan's snowiest areas); March spring",
+    "who_suits": "Powder chasers on a budget, repeat Japan visitors, onsen-town base across several ski areas",
+    "routes": [
+      {
+        "label": "Direct Perth–Tokyo + Shinkansen",
+        "airlines": "ANA (+ JR East)",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop (daily 25 Oct 2026–27 Mar 2027), Narita Express to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Narita (NRT)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Joetsu-Myoko about 1 hr 50 mins, then local train/shuttle to Akakura about 30–45 mins (about 2.5–3 hrs Tokyo to resort)",
+        "approx_total_time": "14–16 hrs Perth to resort"
+      },
+      {
+        "label": "Via Hong Kong to Haneda + Shinkansen",
+        "airlines": "Cathay Pacific (+ JR East)",
+        "route": "Perth (PER) – Hong Kong (HKG) – Tokyo Haneda (HND), train to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Joetsu-Myoko about 1 hr 50 mins, then local train/shuttle to Akakura about 30–45 mins (about 2.5–3 hrs Tokyo to resort)",
+        "approx_total_time": "15.5–17.5 hrs"
+      },
+      {
+        "label": "Via Sydney + Shinkansen",
+        "airlines": "Qantas / Japan Airlines (+ JR East)",
+        "route": "Perth (PER) – Sydney (SYD) – Tokyo Haneda (HND) (Qantas and JAL fly Sydney–Haneda; Melbourne–Narita also exists), then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Joetsu-Myoko about 1 hr 50 mins, then local train/shuttle to Akakura about 30–45 mins (about 2.5–3 hrs Tokyo to resort)",
+        "approx_total_time": "18–20 hrs"
+      }
+    ]
+  },
+  "shiga-kogen": {
+    "best_months": "Jan–March (high altitude, long season into April/May)",
+    "who_suits": "Mileage-hungry intermediates, families, anyone wanting 18 linked areas on one pass and reliable snow late season",
+    "routes": [
+      {
+        "label": "Direct Perth–Tokyo + Shinkansen",
+        "airlines": "ANA (+ JR East)",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop (daily 25 Oct 2026–27 Mar 2027), Narita Express to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Narita (NRT)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Nagano about 1 hr 20 mins, then Nagaden express bus to Shiga Kogen about 70–90 mins (about 2.75–3 hrs Tokyo to resort)",
+        "approx_total_time": "14.5–16 hrs Perth to resort"
+      },
+      {
+        "label": "Via Hong Kong to Haneda + Shinkansen",
+        "airlines": "Cathay Pacific (+ JR East)",
+        "route": "Perth (PER) – Hong Kong (HKG) – Tokyo Haneda (HND), train to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Nagano about 1 hr 20 mins, then Nagaden express bus to Shiga Kogen about 70–90 mins (about 2.75–3 hrs Tokyo to resort)",
+        "approx_total_time": "16–17.5 hrs"
+      },
+      {
+        "label": "Via Sydney + Shinkansen",
+        "airlines": "Qantas / Japan Airlines (+ JR East)",
+        "route": "Perth (PER) – Sydney (SYD) – Tokyo Haneda (HND) (Qantas and JAL fly Sydney–Haneda; Melbourne–Narita also exists), then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Nagano about 1 hr 20 mins, then Nagaden express bus to Shiga Kogen about 70–90 mins (about 2.75–3 hrs Tokyo to resort)",
+        "approx_total_time": "18.5–20.5 hrs"
+      }
+    ]
+  },
+  "madarao": {
+    "best_months": "Jan–Feb powder and tree runs; March spring",
+    "who_suits": "Tree-skiing fans, Ikon pass holders, quieter alternative to Nozawa/Myoko",
+    "routes": [
+      {
+        "label": "Direct Perth–Tokyo + Shinkansen",
+        "airlines": "ANA (+ JR East)",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop (daily 25 Oct 2026–27 Mar 2027), Narita Express to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Narita (NRT)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Iiyama about 1 hr 40 mins, then bus/taxi to Madarao about 25–30 mins (about 2.25–2.5 hrs Tokyo to resort)",
+        "approx_total_time": "13.5–15 hrs Perth to resort"
+      },
+      {
+        "label": "Via Hong Kong to Haneda + Shinkansen",
+        "airlines": "Cathay Pacific (+ JR East)",
+        "route": "Perth (PER) – Hong Kong (HKG) – Tokyo Haneda (HND), train to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Iiyama about 1 hr 40 mins, then bus/taxi to Madarao about 25–30 mins (about 2.25–2.5 hrs Tokyo to resort)",
+        "approx_total_time": "15–16.5 hrs"
+      },
+      {
+        "label": "Via Sydney + Shinkansen",
+        "airlines": "Qantas / Japan Airlines (+ JR East)",
+        "route": "Perth (PER) – Sydney (SYD) – Tokyo Haneda (HND) (Qantas and JAL fly Sydney–Haneda; Melbourne–Narita also exists), then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Iiyama about 1 hr 40 mins, then bus/taxi to Madarao about 25–30 mins (about 2.25–2.5 hrs Tokyo to resort)",
+        "approx_total_time": "17.5–19.5 hrs"
+      }
+    ]
+  },
+  "lotte-arai": {
+    "best_months": "Jan–Feb peak powder; March spring",
+    "who_suits": "Advanced powder skiers wanting in-bounds off-piste, resort-hotel stay, Ikon pass holders",
+    "routes": [
+      {
+        "label": "Direct Perth–Tokyo + Shinkansen",
+        "airlines": "ANA (+ JR East)",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop (daily 25 Oct 2026–27 Mar 2027), Narita Express to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Narita (NRT)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Joetsu-Myoko about 1 hr 50 mins, then free resort shuttle about 30 mins (about 2.25–2.5 hrs Tokyo to resort)",
+        "approx_total_time": "13.5–15 hrs Perth to resort"
+      },
+      {
+        "label": "Via Hong Kong to Haneda + Shinkansen",
+        "airlines": "Cathay Pacific (+ JR East)",
+        "route": "Perth (PER) – Hong Kong (HKG) – Tokyo Haneda (HND), train to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Joetsu-Myoko about 1 hr 50 mins, then free resort shuttle about 30 mins (about 2.25–2.5 hrs Tokyo to resort)",
+        "approx_total_time": "15–16.5 hrs"
+      },
+      {
+        "label": "Via Sydney + Shinkansen",
+        "airlines": "Qantas / Japan Airlines (+ JR East)",
+        "route": "Perth (PER) – Sydney (SYD) – Tokyo Haneda (HND) (Qantas and JAL fly Sydney–Haneda; Melbourne–Narita also exists), then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Hokuriku Shinkansen Tokyo–Joetsu-Myoko about 1 hr 50 mins, then free resort shuttle about 30 mins (about 2.25–2.5 hrs Tokyo to resort)",
+        "approx_total_time": "17.5–19.5 hrs"
+      }
+    ]
+  },
+  "appi-kogen": {
+    "best_months": "Jan–Feb dry Tohoku powder; March sunnier",
+    "who_suits": "Families and intermediates wanting a polished, uncrowded resort with long groomers",
+    "routes": [
+      {
+        "label": "Direct Perth–Tokyo + Shinkansen",
+        "airlines": "ANA (+ JR East)",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop (daily 25 Oct 2026–27 Mar 2027), Narita Express to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Narita (NRT)",
+        "ground_transfer": "Tohoku Shinkansen Tokyo–Morioka about 2 hrs 10 mins, then bus to Appi about 50–60 mins (about 3.25–3.5 hrs Tokyo to resort)",
+        "approx_total_time": "15–16.5 hrs Perth to resort"
+      },
+      {
+        "label": "Via Hong Kong to Haneda + Shinkansen",
+        "airlines": "Cathay Pacific (+ JR East)",
+        "route": "Perth (PER) – Hong Kong (HKG) – Tokyo Haneda (HND), train to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Tohoku Shinkansen Tokyo–Morioka about 2 hrs 10 mins, then bus to Appi about 50–60 mins (about 3.25–3.5 hrs Tokyo to resort)",
+        "approx_total_time": "16.5–18 hrs"
+      },
+      {
+        "label": "Via Sydney + Shinkansen",
+        "airlines": "Qantas / Japan Airlines (+ JR East)",
+        "route": "Perth (PER) – Sydney (SYD) – Tokyo Haneda (HND) (Qantas and JAL fly Sydney–Haneda; Melbourne–Narita also exists), then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Tohoku Shinkansen Tokyo–Morioka about 2 hrs 10 mins, then bus to Appi about 50–60 mins (about 3.25–3.5 hrs Tokyo to resort)",
+        "approx_total_time": "19–21 hrs"
+      }
+    ]
+  },
+  "geto-kogen": {
+    "best_months": "Jan–Feb (heavy snowfall, deep powder); early March still good",
+    "who_suits": "Hardcore powder chasers, tree-run fans, travellers happy with a remote, no-frills base",
+    "routes": [
+      {
+        "label": "Direct Perth–Tokyo + Shinkansen",
+        "airlines": "ANA (+ JR East)",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop (daily 25 Oct 2026–27 Mar 2027), Narita Express to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Narita (NRT)",
+        "ground_transfer": "Tohoku Shinkansen Tokyo–Kitakami about 2 hrs 30 mins, then resort shuttle bus about 50 mins (about 3.5–4 hrs Tokyo to resort; shuttle times are limited)",
+        "approx_total_time": "15.5–17 hrs Perth to resort"
+      },
+      {
+        "label": "Via Hong Kong to Haneda + Shinkansen",
+        "airlines": "Cathay Pacific (+ JR East)",
+        "route": "Perth (PER) – Hong Kong (HKG) – Tokyo Haneda (HND), train to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Tohoku Shinkansen Tokyo–Kitakami about 2 hrs 30 mins, then resort shuttle bus about 50 mins (about 3.5–4 hrs Tokyo to resort; shuttle times are limited)",
+        "approx_total_time": "17–18.5 hrs"
+      },
+      {
+        "label": "Via Sydney + Shinkansen",
+        "airlines": "Qantas / Japan Airlines (+ JR East)",
+        "route": "Perth (PER) – Sydney (SYD) – Tokyo Haneda (HND) (Qantas and JAL fly Sydney–Haneda; Melbourne–Narita also exists), then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Tohoku Shinkansen Tokyo–Kitakami about 2 hrs 30 mins, then resort shuttle bus about 50 mins (about 3.5–4 hrs Tokyo to resort; shuttle times are limited)",
+        "approx_total_time": "19.5–21.5 hrs"
+      }
+    ]
+  },
+  "zao-onsen": {
+    "best_months": "Late Jan–Feb for snow monsters (juhyo); Jan–March skiing",
+    "who_suits": "Sightseers and onsen lovers, intermediates, anyone combining skiing with the snow-monster ropeway",
+    "routes": [
+      {
+        "label": "Direct Perth–Tokyo + Shinkansen",
+        "airlines": "ANA (+ JR East)",
+        "route": "Perth (PER) – Tokyo Narita (NRT) non-stop (daily 25 Oct 2026–27 Mar 2027), Narita Express to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Narita (NRT)",
+        "ground_transfer": "Yamagata Shinkansen Tokyo–Yamagata about 2 hrs 30 mins, then bus to Zao Onsen about 40 mins (about 3.25 hrs Tokyo to resort)",
+        "approx_total_time": "15–16.5 hrs Perth to resort"
+      },
+      {
+        "label": "Via Hong Kong to Haneda + Shinkansen",
+        "airlines": "Cathay Pacific (+ JR East)",
+        "route": "Perth (PER) – Hong Kong (HKG) – Tokyo Haneda (HND), train to Tokyo Station, then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Yamagata Shinkansen Tokyo–Yamagata about 2 hrs 30 mins, then bus to Zao Onsen about 40 mins (about 3.25 hrs Tokyo to resort)",
+        "approx_total_time": "16.5–18 hrs"
+      },
+      {
+        "label": "Via Sydney + Shinkansen",
+        "airlines": "Qantas / Japan Airlines (+ JR East)",
+        "route": "Perth (PER) – Sydney (SYD) – Tokyo Haneda (HND) (Qantas and JAL fly Sydney–Haneda; Melbourne–Narita also exists), then Shinkansen",
+        "gateway": "Tokyo Haneda (HND)",
+        "ground_transfer": "Yamagata Shinkansen Tokyo–Yamagata about 2 hrs 30 mins, then bus to Zao Onsen about 40 mins (about 3.25 hrs Tokyo to resort)",
+        "approx_total_time": "19–21 hrs"
+      }
+    ]
+  }
+}

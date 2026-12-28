@@ -1,0 +1,429 @@
+{
+ "generated": "2026-12-28",
+ "country": "CA",
+ "asset_dir": "shopify/assets/resort-ca",
+ "method": "curl from official sites in resort_links.json (img/og:image/icon/PDF links parsed from HTML); PIL optimise max 800px, webp q70 stepping down / shrinking until <80KB; logos PNG preserving transparency; trail maps white-trimmed, PDF p1 rendered with pdftoppm -scale-to 1600. Webcam stills captured ~midday Perth = night in Canada, so several are night-lit village/base views.",
+ "resorts": {
+  "whistler": {
+   "name": "Whistler Blackcomb",
+   "official": "https://www.whistlerblackcomb.com",
+   "files": {
+    "trailmap": null,
+    "logo": null,
+    "webcam": null
+   },
+   "fallbacks": [
+    "logo: SKIPPED - whistlerblackcomb.com bot-blocked via curl (Akamai/Incapsula stub page, 1.9KB); only 16x16 favicon.ico reachable, too small. Fallback: text wordmark / Flight Stormwatch emblem placeholder; re-fetch via live browser session.",
+    "trailmap: SKIPPED - official trail-maps page and AEM asset PDFs bot-blocked via curl. Fallback: link out to official trail map page; re-fetch via live browser.",
+    "webcam: SKIPPED - mountain-cams page bot-blocked via curl, no static still obtainable. Fallback: link out to official cams page."
+   ]
+  },
+  "fernie": {
+   "name": "Fernie",
+   "official": "https://skifernie.com/",
+   "files": {
+    "trailmap": {
+     "file": "fsw-fernie-trailmap.webp",
+     "source_url": "https://skifernie.com/wp-content/uploads/2026/12/2026-FAR-Trail-map-scaled.jpg",
+     "note": "official 2026 trail map jpg; webp q35",
+     "width": 679,
+     "height": 572,
+     "bytes": 71282
+    },
+    "logo": {
+     "file": "fsw-fernie-logo.png",
+     "source_url": "https://skifernie.com/wp-content/uploads/2016/07/far_winter_logo_web2.png",
+     "note": "official header logo; white logo composited on dark backing",
+     "width": 85,
+     "height": 70,
+     "bytes": 5805
+    },
+    "webcam": {
+     "file": "fsw-fernie-webcam.webp",
+     "source_url": "https://secure.skircr.com/cams/fecam1/image.jpg",
+     "note": "official mountain cam still fecam1 (fecam6 snow-stake rejected on visual check)",
+     "width": 800,
+     "height": 450,
+     "bytes": 27680
+    }
+   },
+   "fallbacks": []
+  },
+  "revelstoke": {
+   "name": "Revelstoke",
+   "official": "https://www.revelstokemountainresort.com/",
+   "files": {
+    "trailmap": {
+     "file": "fsw-revelstoke-trailmap.webp",
+     "source_url": "https://www.revelstokemountainresort.com/site/assets/files/2840/27-map.pdf",
+     "note": "official winter map PDF p1 render; webp q45",
+     "width": 522,
+     "height": 577,
+     "bytes": 77934
+    },
+    "logo": {
+     "file": "fsw-revelstoke-logo.png",
+     "source_url": "https://www.revelstokemountainresort.com/favicons/apple-touch-icon.png",
+     "note": "fallback: apple-touch icon 180px (header logo is SVG)",
+     "width": 180,
+     "height": 180,
+     "bytes": 3573
+    },
+    "webcam": {
+     "file": "fsw-revelstoke-webcam.webp",
+     "source_url": "https://www.revelstokemountainresort.com/uploads/webcams/village.jpg",
+     "note": "official village webcam still (webcam page cams are Ozolio iframes); webp q70",
+     "width": 800,
+     "height": 450,
+     "bytes": 41532
+    }
+   },
+   "fallbacks": [
+    "logo: apple-touch icon used (header logo SVG only)",
+    "webcam: village still from official homepage (webcam page cams are Ozolio iframe streams)"
+   ]
+  },
+  "lake-louise": {
+   "name": "Lake Louise",
+   "official": "https://www.skilouise.com/",
+   "files": {
+    "trailmap": {
+     "file": "fsw-lake-louise-trailmap.webp",
+     "source_url": "https://www.skilouise.com/wp-content/uploads/2025/12/llsr-front-side-and-larch-trail-map-25-26-v1.jpg",
+     "note": "official 25/26 front side + Larch trail map; webp q45",
+     "width": 680,
+     "height": 680,
+     "bytes": 77810
+    },
+    "logo": {
+     "file": "fsw-lake-louise-logo.png",
+     "source_url": "https://www.skilouise.com/wp-content/uploads/2019/07/logo.png",
+     "note": "official site logo png",
+     "width": 359,
+     "height": 183,
+     "bytes": 12880
+    },
+    "webcam": {
+     "file": "fsw-lake-louise-webcam.webp",
+     "source_url": "https://cams.skilouise.com/cam7.jpg",
+     "note": "official mountain cam still cam7; webp q70",
+     "width": 800,
+     "height": 450,
+     "bytes": 6226
+    }
+   },
+   "fallbacks": []
+  },
+  "sunshine-village": {
+   "name": "Sunshine Village",
+   "official": "https://www.skibanff.com/",
+   "files": {
+    "trailmap": {
+     "file": "fsw-sunshine-village-trailmap.webp",
+     "source_url": "https://www.skibanff.com/sites/default/files/2026-07/SSV25_TrailMap_LookOut_web.pdf",
+     "note": "official Lookout Mountain trail map PDF p1 render; webp q30",
+     "width": 800,
+     "height": 629,
+     "bytes": 69718
+    },
+    "logo": {
+     "file": "fsw-sunshine-village-logo.png",
+     "source_url": "https://www.skibanff.com/themes/custom/origin/images/favicon/apple-touch-icon.png",
+     "note": "fallback: apple-touch icon 180px (header logo is SVG)",
+     "width": 180,
+     "height": 180,
+     "bytes": 12879
+    },
+    "webcam": {
+     "file": "fsw-sunshine-village-webcam.webp",
+     "source_url": "https://cameras.skibanff.com/dynamic/131m",
+     "note": "official cam still: Sunshine Mountain Lodge and Village; webp q70",
+     "width": 800,
+     "height": 450,
+     "bytes": 34180
+    }
+   },
+   "fallbacks": [
+    "logo: apple-touch icon used (header logo SVG only)"
+   ]
+  },
+  "big-white": {
+   "name": "Big White",
+   "official": "https://www.bigwhite.com/",
+   "files": {
+    "trailmap": {
+     "file": "fsw-big-white-trailmap.webp",
+     "source_url": "https://www.bigwhite.com/sites/default/files/inline-files/BWSR-Alpine-Trail-Map-2026-27-WEB.pdf",
+     "note": "official 2026/27 alpine trail map PDF p1 render; webp q55",
+     "width": 577,
+     "height": 385,
+     "bytes": 74586
+    },
+    "logo": {
+     "file": "fsw-big-white-logo.png",
+     "source_url": "https://www.bigwhite.com/themes/custom/ht_bigwhite/images/icons/logo/bw-logo-xl@2x.png",
+     "note": "official logo png (og:image)",
+     "width": 438,
+     "height": 220,
+     "bytes": 57274
+    },
+    "webcam": {
+     "file": "fsw-big-white-webcam.webp",
+     "source_url": "http://www.bigwhite.com/sites/default/files/village_663.jpg",
+     "note": "official village webcam still; webp q70",
+     "width": 800,
+     "height": 450,
+     "bytes": 19016
+    }
+   },
+   "fallbacks": []
+  },
+  "sun-peaks": {
+   "name": "Sun Peaks",
+   "official": "https://www.sunpeaksresort.com/",
+   "files": {
+    "trailmap": {
+     "file": "fsw-sun-peaks-trailmap.webp",
+     "source_url": "https://www.sunpeaksresort.com/sites/default/files/styles/4500/public/2026-10/SPR-Alpine-Map-No-Legend-2026-27-Web-Compressed.jpg?itok=GOGjPU8m",
+     "note": "official 2026/27 alpine map jpg; webp q35",
+     "width": 577,
+     "height": 565,
+     "bytes": 74352
+    },
+    "logo": {
+     "file": "fsw-sun-peaks-logo.png",
+     "source_url": "https://www.sunpeaksresort.com/themes/custom/sunpeaksresort/images/favicon/apple-touch-icon.png",
+     "note": "fallback: apple-touch icon 180px (header logo is SVG)",
+     "width": 180,
+     "height": 180,
+     "bytes": 7991
+    },
+    "webcam": {
+     "file": "fsw-sun-peaks-webcam.webp",
+     "source_url": "https://www.sunpeaksresort.com/sites/default/files/spr_website_data/webcams/sundance.jpg",
+     "note": "official Sundance webcam still; webp q70",
+     "width": 800,
+     "height": 450,
+     "bytes": 7160
+    }
+   },
+   "fallbacks": [
+    "logo: apple-touch icon used (header logo SVG only)"
+   ]
+  },
+  "kicking-horse": {
+   "name": "Kicking Horse",
+   "official": "https://kickinghorseresort.com",
+   "files": {
+    "trailmap": {
+     "file": "fsw-kicking-horse-trailmap.webp",
+     "source_url": "https://kickinghorseresort.com/wp-content/uploads/2026/12/KHmap26-FOLDED-MAPv2-1.pdf",
+     "note": "official trail map PDF p1 render; webp q70",
+     "width": 800,
+     "height": 367,
+     "bytes": 74682
+    },
+    "logo": {
+     "file": "fsw-kicking-horse-logo.png",
+     "source_url": "https://kickinghorseresort.com/wp-content/uploads/2018/03/cropped-KHMR-favicon-512x512-192x192.png",
+     "note": "fallback: site icon 192px (header logo is small white 80x62)",
+     "width": 192,
+     "height": 192,
+     "bytes": 16657
+    },
+    "webcam": {
+     "file": "fsw-kicking-horse-webcam.webp",
+     "source_url": "https://secure.skircr.com/cams/khcam3/eagleeyecam.jpg",
+     "note": "official Eagle Eye cam still; webp q70",
+     "width": 800,
+     "height": 450,
+     "bytes": 16232
+    }
+   },
+   "fallbacks": [
+    "logo: site icon used (header logo small white-on-transparent 80x62)"
+   ]
+  },
+  "silverstar": {
+   "name": "SilverStar",
+   "official": "https://www.skisilverstar.com/",
+   "files": {
+    "trailmap": {
+     "file": "fsw-silverstar-trailmap.webp",
+     "source_url": "https://cms.skisilverstar.com/sites/default/files/2025-10/25-26%20Web%20Map%20V2.pdf",
+     "note": "official 25/26 web trail map PDF p1 render (via Gatsby page-data); webp q35",
+     "width": 578,
+     "height": 680,
+     "bytes": 79246
+    },
+    "logo": {
+     "file": "fsw-silverstar-logo.png",
+     "source_url": "https://www.skisilverstar.com/icons/icon-512x512.png",
+     "note": "fallback: site icon 512px (no raster header logo in HTML)",
+     "width": 512,
+     "height": 512,
+     "bytes": 10993
+    },
+    "webcam": {
+     "file": "fsw-silverstar-webcam.webp",
+     "source_url": "https://s3-us-west-2.amazonaws.com/skisilverstar.webcams/webcams/webcam.jpg",
+     "note": "official Village Cam still; webp q70",
+     "width": 800,
+     "height": 450,
+     "bytes": 55492
+    }
+   },
+   "fallbacks": [
+    "logo: site icon 512px used (no raster header logo in HTML); renders soft at large sizes"
+   ]
+  },
+  "panorama": {
+   "name": "Panorama",
+   "official": "https://www.panoramaresort.com",
+   "files": {
+    "trailmap": {
+     "file": "fsw-panorama-trailmap.webp",
+     "source_url": "https://image.isu.pub/260916175102-14a3d906dece143063de8dc8ebf424bc/jpg/page_1_social_preview.jpg",
+     "note": "official 2024/25 trail map via Issuu link on official maps page (issuu.com/panoramamountainvillage/docs/panorama_w2024-25_trail_map), main-map snippet crop; webp q70",
+     "width": 800,
+     "height": 506,
+     "bytes": 75666
+    },
+    "logo": {
+     "file": "fsw-panorama-logo.png",
+     "source_url": "https://www.panoramaresort.com/resources/themes/panoramaresort/images/icons/favicon-196x196.png",
+     "note": "fallback: site icon 196px (header logo is SVG)",
+     "width": 196,
+     "height": 196,
+     "bytes": 3258
+    },
+    "webcam": {
+     "file": "fsw-panorama-webcam.webp",
+     "source_url": "https://www.panoramaresort.com/webcam-api/latest/10/800/450",
+     "note": "official webcam-api latest still cam10 at 800x450; webp q70",
+     "width": 800,
+     "height": 450,
+     "bytes": 36158
+    }
+   },
+   "fallbacks": [
+    "logo: site icon used (header logo SVG only)",
+    "trailmap: 2024/25 map via official Issuu link (no PDF/jpg on official site)"
+   ]
+  },
+  "whitewater": {
+   "name": "Whitewater",
+   "official": "https://whitewatermountainresort.com/",
+   "files": {
+    "trailmap": {
+     "file": "fsw-whitewater-trailmap.webp",
+     "source_url": "https://whitewatermountainresort.com/site/assets/files/4827/trail_map_inside_2026_2027_rgb.png",
+     "note": "official 2026/27 trail map png; webp q40",
+     "width": 533,
+     "height": 800,
+     "bytes": 79382
+    },
+    "logo": {
+     "file": "fsw-whitewater-logo.png",
+     "source_url": "https://whitewatermountainresort.com/_apple-touch-icon.png",
+     "note": "fallback: apple-touch icon 180px (header logo inline SVG); white logo composited on dark backing",
+     "width": 180,
+     "height": 180,
+     "bytes": 4576
+    },
+    "webcam": {
+     "file": "fsw-whitewater-webcam.webp",
+     "source_url": "https://webcams.skiwhitewater.com/webcams/summit/current.jpg",
+     "note": "official Summit webcam still; webp q70",
+     "width": 800,
+     "height": 450,
+     "bytes": 8894
+    }
+   },
+   "fallbacks": [
+    "logo: apple-touch icon used (header logo inline SVG)"
+   ]
+  },
+  "red-mountain": {
+   "name": "Red Mountain",
+   "official": "https://www.redresort.com/",
+   "files": {
+    "trailmap": {
+     "file": "fsw-red-mountain-trailmap.webp",
+     "source_url": "https://rr-assets.b-cdn.net/wp-content/uploads/2020/09/RED-Trail-Map-25-26-Web.pdf",
+     "note": "official 25/26 trail map PDF p1 render; webp q30",
+     "width": 800,
+     "height": 640,
+     "bytes": 66958
+    },
+    "logo": {
+     "file": "fsw-red-mountain-logo.png",
+     "source_url": "https://www.redresort.com/wp-content/uploads/2020/09/favicon-180x180-1.png",
+     "note": "fallback: apple-touch icon 180px (header logo is white SVG)",
+     "width": 180,
+     "height": 180,
+     "bytes": 3733
+    },
+    "webcam": {
+     "file": "fsw-red-mountain-webcam.webp",
+     "source_url": "https://weather-redresort-com.b-cdn.net/cams/redbasecam700.jpg",
+     "note": "official base cam still; webp q70",
+     "width": 700,
+     "height": 396,
+     "bytes": 12224
+    }
+   },
+   "fallbacks": [
+    "logo: apple-touch icon used (header logo white SVG)"
+   ]
+  },
+  "mount-washington": {
+   "name": "Mount Washington",
+   "official": "https://www.mountwashington.ca",
+   "files": {
+    "trailmap": {
+     "file": "fsw-mount-washington-trailmap.webp",
+     "source_url": "https://www.mountwashington.ca/wp-content/uploads/migrated/downloads/resort/alpine-2025-trail-map.jpg",
+     "note": "official alpine trail map jpg; webp q70",
+     "width": 800,
+     "height": 372,
+     "bytes": 68810
+    },
+    "logo": {
+     "file": "fsw-mount-washington-logo.png",
+     "source_url": "https://www.mountwashington.ca/wp-content/uploads/2026/08/mtw_site_icon-300x300.png",
+     "note": "fallback: site icon 300px (header logo is SVG)",
+     "width": 300,
+     "height": 300,
+     "bytes": 22473
+    },
+    "webcam": {
+     "file": "fsw-mount-washington-webcam.webp",
+     "source_url": "https://www.mountwashington.ca/wp-content/uploads/2026/07/webcamshero-1024x576.webp",
+     "note": "fallback: webcams page hero image (live cams are Ozolio/CameraFTP iframes, no static still); webp q70",
+     "width": 800,
+     "height": 450,
+     "bytes": 43314
+    }
+   },
+   "fallbacks": [
+    "logo: site icon used (header logo SVG only)",
+    "webcam: webcams-page hero image used (live cams are Ozolio/CameraFTP iframe streams, no static still)"
+   ]
+  },
+  "tremblant": {
+   "name": "Tremblant",
+   "official": "https://www.tremblant.ca/",
+   "files": {
+    "trailmap": null,
+    "logo": null,
+    "webcam": null
+   },
+   "fallbacks": [
+    "logo: SKIPPED - tremblant.ca Incapsula-blocked via curl (212-byte stub); groups.tremblant.ca has no raster logo. Fallback: text wordmark placeholder; re-fetch via live browser.",
+    "trailmap: SKIPPED - main site blocked; only official PDF reachable (groups.tremblant.ca/pdf/map-tremblant-h2425.pdf) is the pedestrian village map, not the ski trail map, so not used. Fallback: link out to official maps page.",
+    "webcam: SKIPPED - webcams page Incapsula-blocked via curl, no static still obtainable. Fallback: link out to official webcams page."
+   ]
+  }
+ }
+}

@@ -1,0 +1,717 @@
+{
+ "verified": "2026-12-28",
+ "note": "Official-site URLs verified via search/open; null=unverified. Link-out only.",
+ "resorts": [
+  {
+   "slug": "falls-creek",
+   "name": "Falls Creek",
+   "official": "https://www.fallscreek.com.au/",
+   "snow_report": "https://www.fallscreek.com.au/snowreport/",
+   "webcam": "https://www.fallscreek.com.au/snow-cams/?season=summer",
+   "trail_map": "https://www.fallscreek.com.au/winter-maps/ski-snowboard-trail-map/",
+   "source_domains": [
+    "fallscreek.com.au"
+   ],
+   "country": "AU",
+   "region": "Victoria",
+   "page_handle": "stormwatch-falls-creek",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "perisher",
+   "name": "Perisher",
+   "official": "https://www.perisher.com.au/",
+   "snow_report": "https://www.perisher.com.au/reports-cams/reports/snow-report",
+   "webcam": "https://www.perisher.com.au/reports-cams/cams",
+   "trail_map": "https://www.perisher.com.au/plan-your-trip/new-to-perisher/trail-maps",
+   "source_domains": [
+    "perisher.com.au"
+   ],
+   "country": "AU",
+   "region": "New South Wales",
+   "page_handle": "stormwatch-perisher",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "thredbo",
+   "name": "Thredbo",
+   "official": "https://www.thredbo.com.au/",
+   "snow_report": "https://www.thredbo.com.au/weather/weather-report/",
+   "webcam": "https://www.thredbo.com.au/weather/snow-cams/",
+   "trail_map": "https://www.thredbo.com.au/the-mountain/mountain-map/",
+   "source_domains": [
+    "thredbo.com.au"
+   ],
+   "country": "AU",
+   "region": "New South Wales",
+   "page_handle": "stormwatch-thredbo",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "mount-hotham",
+   "name": "Mt Hotham",
+   "official": "https://www.mthotham.com.au/",
+   "snow_report": "https://www.mthotham.com.au/mountain/conditions/snow-reports",
+   "webcam": "https://www.mthotham.com.au/mountain/conditions/snow-cams",
+   "trail_map": "https://www.mthotham.com.au/mountain/explore/trail-maps",
+   "source_domains": [
+    "mthotham.com.au"
+   ],
+   "country": "AU",
+   "region": "Victoria",
+   "page_handle": "stormwatch-mount-hotham",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "mount-buller",
+   "name": "Mt Buller",
+   "official": "https://www.mtbuller.com.au/winter",
+   "snow_report": "https://www.mtbuller.com.au/winter/snow-weather/snow-report",
+   "webcam": "https://www.mtbuller.com.au/winter/weather/web-cams?hsLang=en-au",
+   "trail_map": "https://www.mtbuller.com.au/winter/maps",
+   "source_domains": [
+    "mtbuller.com.au"
+   ],
+   "country": "AU",
+   "region": "Victoria",
+   "page_handle": "stormwatch-mount-buller",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "charlotte-pass",
+   "name": "Charlotte Pass",
+   "official": "https://charlottepass.com.au/",
+   "snow_report": "https://charlottepass.com.au/on-mountain/#Snow-Report",
+   "webcam": "https://charlottepass.com.au/on-mountain/#snow-cams",
+   "trail_map": "https://charlottepass.com.au/on-mountain/#Trail-Map",
+   "source_domains": [
+    "charlottepass.com.au"
+   ],
+   "country": "AU",
+   "region": "New South Wales",
+   "page_handle": "stormwatch-charlotte-pass",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "selwyn",
+   "name": "Selwyn",
+   "official": "https://selwynsnow.com.au",
+   "snow_report": "https://selwynsnow.com.au/snow-and-weather/?t=1796520151183",
+   "webcam": "https://selwynsnow.com.au",
+   "trail_map": null,
+   "source_domains": [
+    "selwynsnow.com.au"
+   ],
+   "country": "AU",
+   "region": "New South Wales",
+   "page_handle": "stormwatch-selwyn",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "mount-baw-baw",
+   "name": "Mt Baw Baw",
+   "official": "https://mountbawbaw.com.au/",
+   "snow_report": "https://mountbawbaw.com.au/reports/snow-weather/",
+   "webcam": "https://mountbawbaw.com.au/reports/off-line/",
+   "trail_map": "https://mountbawbaw.com.au/the-resort/downloads-maps/",
+   "source_domains": [
+    "mountbawbaw.com.au"
+   ],
+   "country": "AU",
+   "region": "Victoria",
+   "page_handle": "stormwatch-mount-baw-baw",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "ben-lomond",
+   "name": "Ben Lomond",
+   "official": "https://benlomondalpineresort.com.au",
+   "snow_report": "https://benlomondalpineresort.com.au/snow-report/",
+   "webcam": "https://benlomondalpineresort.com.au/weather-cam/",
+   "trail_map": "https://benlomondalpineresort.com.au/ski-tasmania/",
+   "source_domains": [
+    "benlomondalpineresort.com.au"
+   ],
+   "country": "AU",
+   "region": "Tasmania",
+   "page_handle": "stormwatch-ben-lomond",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "mt-hutt",
+   "name": "Mt Hutt",
+   "official": "https://www.mthutt.co.nz/",
+   "snow_report": "https://www.mthutt.co.nz/weather-report",
+   "webcam": "https://www.mthutt.co.nz/weather-report",
+   "trail_map": "https://www.mthutt.co.nz/mountain-info",
+   "source_domains": [
+    "mthutt.co.nz"
+   ],
+   "country": "NZ",
+   "region": "Canterbury",
+   "page_handle": "stormwatch-mt-hutt",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "treble-cone",
+   "name": "Treble Cone",
+   "official": "https://cardrona-treblecone.com/treblecone",
+   "snow_report": "https://cardrona-treblecone.com/snow-report",
+   "webcam": "https://cardrona-treblecone.com/webcams",
+   "trail_map": "https://cardrona-treblecone.com/mountains/maps",
+   "source_domains": [
+    "cardrona-treblecone.com"
+   ],
+   "country": "NZ",
+   "region": "Otago",
+   "page_handle": "stormwatch-treble-cone",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "cardrona",
+   "name": "Cardrona",
+   "official": "https://cardrona-treblecone.com/cardrona",
+   "snow_report": "https://cardrona-treblecone.com/snow-report",
+   "webcam": "https://cardrona-treblecone.com/webcams",
+   "trail_map": "https://cardrona-treblecone.com/mountains/maps",
+   "source_domains": [
+    "cardrona-treblecone.com"
+   ],
+   "country": "NZ",
+   "region": "Otago",
+   "page_handle": "stormwatch-cardrona",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "coronet-peak",
+   "name": "Coronet Peak",
+   "official": "https://www.coronetpeak.co.nz/",
+   "snow_report": "https://www.coronetpeak.co.nz/weather-report",
+   "webcam": "https://www.coronetpeak.co.nz/weather-report",
+   "trail_map": "https://www.coronetpeak.co.nz/mountain-info",
+   "source_domains": [
+    "coronetpeak.co.nz"
+   ],
+   "country": "NZ",
+   "region": "Otago",
+   "page_handle": "stormwatch-coronet-peak",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "the-remarkables",
+   "name": "The Remarkables",
+   "official": "https://www.theremarkables.co.nz/",
+   "snow_report": "https://www.theremarkables.co.nz/weather-report",
+   "webcam": "https://www.theremarkables.co.nz/weather-report",
+   "trail_map": "https://www.theremarkables.co.nz/mountain-info",
+   "source_domains": [
+    "theremarkables.co.nz"
+   ],
+   "country": "NZ",
+   "region": "Otago",
+   "page_handle": "stormwatch-the-remarkables",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "craigieburn",
+   "name": "Craigieburn",
+   "official": "https://www.craigieburn.co.nz/",
+   "snow_report": "https://www.craigieburn.co.nz/plan",
+   "webcam": "https://www.craigieburn.co.nz/plan",
+   "trail_map": null,
+   "source_domains": [
+    "craigieburn.co.nz"
+   ],
+   "country": "NZ",
+   "region": "Canterbury",
+   "page_handle": "stormwatch-craigieburn",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "porters",
+   "name": "Porters",
+   "official": "https://portersalpineresort.com/",
+   "snow_report": "https://portersalpineresort.com/snow-report/",
+   "webcam": "https://portersalpineresort.com/snow-report/",
+   "trail_map": "https://portersalpineresort.com/winter/lifts-trails-parks/",
+   "source_domains": [
+    "portersalpineresort.com"
+   ],
+   "country": "NZ",
+   "region": "Canterbury",
+   "page_handle": "stormwatch-porters",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "ohau",
+   "name": "Ohau",
+   "official": "https://www.ohau.co.nz/",
+   "snow_report": null,
+   "webcam": "https://www.ohau.co.nz/snow-report/webcams",
+   "trail_map": null,
+   "source_domains": [
+    "ohau.co.nz"
+   ],
+   "country": "NZ",
+   "region": "Canterbury",
+   "page_handle": "stormwatch-ohau",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "whakapapa",
+   "name": "Whakapapa",
+   "official": "https://www.whakapapa.com/winter",
+   "snow_report": "https://www.whakapapa.com/report",
+   "webcam": "https://www.whakapapa.com/report",
+   "trail_map": "https://media.whakapapa.com/Whakapapa_Winter_Map_2026_d17a081a1a.pdf",
+   "source_domains": [
+    "whakapapa.com",
+    "media.whakapapa.com"
+   ],
+   "country": "NZ",
+   "region": "Manawatu-Whanganui",
+   "page_handle": "stormwatch-whakapapa",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "turoa",
+   "name": "Turoa",
+   "official": "https://www.pureturoa.nz/",
+   "snow_report": "https://www.pureturoa.nz/snow-report",
+   "webcam": "https://www.pureturoa.nz/webcams",
+   "trail_map": "https://www.pureturoa.nz/discover/turoa-winter-trail-map",
+   "source_domains": [
+    "pureturoa.nz"
+   ],
+   "country": "NZ",
+   "region": "Manawatu-Whanganui",
+   "page_handle": "stormwatch-turoa",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "niseko",
+   "name": "Niseko",
+   "official": "https://www.niseko.ne.jp/en/",
+   "snow_report": "https://www.niseko.ne.jp/en/niseko-snow-report/",
+   "webcam": "https://www.niseko.ne.jp/en/livecamera/",
+   "trail_map": "https://www.niseko.ne.jp/en/map/",
+   "source_domains": [
+    "www.niseko.ne.jp"
+   ],
+   "country": "JP",
+   "region": "Hokkaido",
+   "page_handle": "stormwatch-niseko",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "rusutsu",
+   "name": "Rusutsu",
+   "official": "https://rusutsu.com/en/",
+   "snow_report": "https://rusutsu.com/en/snow-and-weather-report/",
+   "webcam": "https://rusutsu.com/en/live-mountain-cams/",
+   "trail_map": "https://rusutsu.com/en/trail-map",
+   "source_domains": [
+    "rusutsu.com"
+   ],
+   "country": "JP",
+   "region": "Hokkaido",
+   "page_handle": "stormwatch-rusutsu",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "furano",
+   "name": "Furano",
+   "official": "https://www.princehotels.cn/en/ski/furano/",
+   "snow_report": "https://furapuri.com/ski/",
+   "webcam": "https://www.princehotels.co.jp/ski/furano/livecamera/",
+   "trail_map": "https://www.princehotels.cn/en/ski/furano/mountain_map.jpg",
+   "source_domains": [
+    "www.princehotels.cn",
+    "furapuri.com",
+    "www.princehotels.co.jp"
+   ],
+   "country": "JP",
+   "region": "Hokkaido",
+   "page_handle": "stormwatch-furano",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "hakuba",
+   "name": "Hakuba",
+   "official": "https://www.happo-one.jp/en/",
+   "snow_report": "https://www.happo-one.jp/en/gelande/lift-report/",
+   "webcam": "https://www.happo-one.jp/en/gelande/livecamera/",
+   "trail_map": "https://www.happo-one.jp/en/gelande/course/",
+   "source_domains": [
+    "www.happo-one.jp"
+   ],
+   "country": "JP",
+   "region": "Nagano",
+   "page_handle": "stormwatch-hakuba",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "nozawa-onsen",
+   "name": "Nozawa Onsen",
+   "official": "https://en.nozawaski.com/",
+   "snow_report": "https://en.nozawaski.com/the-mountain/moutain-info/slopes-lifts/",
+   "webcam": "https://en.nozawaski.com/the-mountain/moutain-info/livecams/",
+   "trail_map": "https://nozawaski.com/winter/course/map/",
+   "source_domains": [
+    "en.nozawaski.com",
+    "nozawaski.com"
+   ],
+   "country": "JP",
+   "region": "Nagano",
+   "page_handle": "stormwatch-nozawa-onsen",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "myoko",
+   "name": "Myoko",
+   "official": "https://akr-ski.com/",
+   "snow_report": "https://akr-ski.com/slope",
+   "webcam": "https://akr-ski.com/",
+   "trail_map": "https://akr-ski.com/slope",
+   "source_domains": [
+    "akr-ski.com"
+   ],
+   "country": "JP",
+   "region": "Niigata",
+   "page_handle": "stormwatch-myoko",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "shiga-kogen",
+   "name": "Shiga Kogen",
+   "official": "https://www.shigakogen.gr.jp/english/index.html",
+   "snow_report": "https://www.shigakogen.gr.jp/english/topics/shigakogen-ski-infomation.html",
+   "webcam": "https://www.shigakogen.gr.jp/english/live/index.html",
+   "trail_map": "https://www.shigakogen.gr.jp/english/topics/liftpassguide.html",
+   "source_domains": [
+    "www.shigakogen.gr.jp"
+   ],
+   "country": "JP",
+   "region": "Nagano",
+   "page_handle": "stormwatch-shiga-kogen",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "appi-kogen",
+   "name": "Appi Kogen",
+   "official": "https://www.appi.co.jp/en/experience/white-season/",
+   "snow_report": "https://appi.co.jp/snow-mountain-resort/info/",
+   "webcam": "https://appi.co.jp/snow-mountain-resort/info/",
+   "trail_map": "https://www.appi.co.jp/snow-mountain-resort/course/",
+   "source_domains": [
+    "www.appi.co.jp",
+    "appi.co.jp"
+   ],
+   "country": "JP",
+   "region": "Iwate",
+   "page_handle": "stormwatch-appi-kogen",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "tomamu",
+   "name": "Tomamu",
+   "official": "https://www.snowtomamu.jp/winter/en/",
+   "snow_report": "https://www.snowtomamu.jp/winter/en/",
+   "webcam": null,
+   "trail_map": "https://www.snowtomamu.jp/winter/en/ski/ski-slope/",
+   "source_domains": [
+    "snowtomamu.jp"
+   ],
+   "country": "JP",
+   "region": "Hokkaido",
+   "page_handle": "stormwatch-tomamu",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "kiroro",
+   "name": "Kiroro",
+   "official": "https://www.kiroro.co.jp/ja/",
+   "snow_report": "https://www.kiroro.co.jp/dashboard/",
+   "webcam": "https://www.kiroro.co.jp/ja/livecamera/",
+   "trail_map": "https://www.kiroro.co.jp/guide_map/",
+   "source_domains": [
+    "kiroro.co.jp"
+   ],
+   "country": "JP",
+   "region": "Hokkaido",
+   "page_handle": "stormwatch-kiroro",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "madarao",
+   "name": "Madarao",
+   "official": "https://www.madarao.jp/en",
+   "snow_report": "https://www.madarao.jp/en",
+   "webcam": "https://www.madarao.jp/en",
+   "trail_map": "https://www.madarao.jp/ski/course",
+   "source_domains": [
+    "madarao.jp"
+   ],
+   "country": "JP",
+   "region": "Nagano",
+   "page_handle": "stormwatch-madarao",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "zao-onsen",
+   "name": "Zao Onsen",
+   "official": "https://zaomountainresort.com/ski/",
+   "snow_report": "https://zaomountainresort.com/ski/",
+   "webcam": "https://zaomountainresort.com/live-camera-ski/",
+   "trail_map": "https://zaomountainresort.com/ski/",
+   "source_domains": [
+    "zaomountainresort.com"
+   ],
+   "country": "JP",
+   "region": "Yamagata",
+   "page_handle": "stormwatch-zao-onsen",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "geto-kogen",
+   "name": "Geto Kogen",
+   "official": "https://www.getokogen.com/winter_en/index.html",
+   "snow_report": "https://www.getokogen.com/winter/index.html",
+   "webcam": "https://www.getokogen.com/winter/index.html",
+   "trail_map": "https://www.getokogen.com/winter_en/01trail/",
+   "source_domains": [
+    "getokogen.com"
+   ],
+   "country": "JP",
+   "region": "Iwate",
+   "page_handle": "stormwatch-geto-kogen",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "lotte-arai",
+   "name": "Lotte Arai",
+   "official": "https://www.lottehotel.com/arai-resort/en/snow-season",
+   "snow_report": "https://www.lottehotel.com/arai-resort/en/snow/slopes-guide?focus=livecam",
+   "webcam": "https://www.lottehotel.com/arai-resort/en/snow/slopes-guide?focus=livecam",
+   "trail_map": "https://www.lottehotel.com/prerendered/arai-resort/en/snow/slopes-map/index.html",
+   "source_domains": [
+    "lottehotel.com"
+   ],
+   "country": "JP",
+   "region": "Niigata",
+   "page_handle": "stormwatch-lotte-arai",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "whistler",
+   "name": "Whistler Blackcomb",
+   "official": "https://www.whistlerblackcomb.com",
+   "snow_report": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+   "webcam": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+   "trail_map": "https://www.whistlerblackcomb.com/the-mountain/about-the-mountain/trail-maps.aspx",
+   "source_domains": [
+    "www.whistlerblackcomb.com"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-whistler",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "fernie",
+   "name": "Fernie",
+   "official": "https://skifernie.com/",
+   "snow_report": "https://skifernie.com/conditions/snow-report/",
+   "webcam": "https://skifernie.com/conditions/mountain-cam/",
+   "trail_map": "https://skifernie.com/discover-fernie/resort-map/",
+   "source_domains": [
+    "skifernie.com"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-fernie",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "revelstoke",
+   "name": "Revelstoke",
+   "official": "https://www.revelstokemountainresort.com/",
+   "snow_report": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
+   "webcam": "https://www.revelstokemountainresort.com/mountain/conditions/webcams/",
+   "trail_map": "https://www.revelstokemountainresort.com/discover/about/trail-maps/",
+   "source_domains": [
+    "www.revelstokemountainresort.com"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-revelstoke",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "lake-louise",
+   "name": "Lake Louise",
+   "official": "https://www.skilouise.com/",
+   "snow_report": "https://www.skilouise.com/snow-conditions/",
+   "webcam": "https://www.skilouise.com/mountain-cam",
+   "trail_map": "https://www.skilouise.com/explore-winter/winter-ski-ride/lift-runs-parks-status/",
+   "source_domains": [
+    "www.skilouise.com"
+   ],
+   "country": "CA",
+   "region": "Alberta",
+   "page_handle": "stormwatch-lake-louise",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "sunshine-village",
+   "name": "Sunshine Village",
+   "official": "https://www.skibanff.com/",
+   "snow_report": "https://www.skibanff.com/the-mountain/mountain-report/current-conditions",
+   "webcam": "https://www.skibanff.com/webcams",
+   "trail_map": "https://www.skibanff.com/the-mountain/lifts-terrain/trail-maps",
+   "source_domains": [
+    "www.skibanff.com"
+   ],
+   "country": "CA",
+   "region": "Alberta",
+   "page_handle": "stormwatch-sunshine-village",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "big-white",
+   "name": "Big White",
+   "official": "https://www.bigwhite.com/",
+   "snow_report": "https://www.bigwhite.com/daily-snow-report",
+   "webcam": "https://www.bigwhite.com/mountain-conditions/webcams",
+   "trail_map": "https://m.bigwhite.com/explore/mountain-info/maps",
+   "source_domains": [
+    "www.bigwhite.com",
+    "m.bigwhite.com"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-big-white",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "sun-peaks",
+   "name": "Sun Peaks",
+   "official": "https://www.sunpeaksresort.com/",
+   "snow_report": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
+   "webcam": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams",
+   "trail_map": "https://www.sunpeaksresort.com/ski-ride/the-mountain/trail-maps-stats",
+   "source_domains": [
+    "www.sunpeaksresort.com"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-sun-peaks",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "kicking-horse",
+   "name": "Kicking Horse",
+   "official": "https://kickinghorseresort.com",
+   "snow_report": "https://kickinghorseresort.com/conditions/snow-report/",
+   "webcam": "https://kickinghorseresort.com/conditions/mountain-cam/",
+   "trail_map": "https://kickinghorseresort.com/discover-kickinghorse/resort-map/",
+   "source_domains": [
+    "kickinghorseresort.com"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-kicking-horse",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "silverstar",
+   "name": "SilverStar",
+   "official": "https://www.skisilverstar.com/",
+   "snow_report": null,
+   "webcam": "https://www.skisilverstar.com/the-mountain/webcams/",
+   "trail_map": "https://www.skisilverstar.com/the-mountain/mountain-maps/winter-maps/",
+   "source_domains": [
+    "skisilverstar.com"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-silverstar",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "panorama",
+   "name": "Panorama",
+   "official": "https://www.panoramaresort.com",
+   "snow_report": "https://www.panoramaresort.com/panorama-today/daily-snow-report",
+   "webcam": "https://www.panoramaresort.com/panorama-today/mountain-webcams",
+   "trail_map": "https://www.panoramaresort.com/while-you-are-here/map",
+   "source_domains": [
+    "panoramaresort.com"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-panorama",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "whitewater",
+   "name": "Whitewater",
+   "official": "https://whitewatermountainresort.com/",
+   "snow_report": "https://whitewatermountainresort.com/conditions/",
+   "webcam": "https://whitewatermountainresort.com/webcams",
+   "trail_map": "https://whitewatermountainresort.com/trail-maps",
+   "source_domains": [
+    "whitewatermountainresort.com"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-whitewater",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "red-mountain",
+   "name": "Red Mountain",
+   "official": "https://www.redresort.com/",
+   "snow_report": "https://www.redresort.com/report/",
+   "webcam": "https://www.redresort.com/report/",
+   "trail_map": "https://www.redresort.com/maps-stats/",
+   "source_domains": [
+    "redresort.com"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-red-mountain",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "mount-washington",
+   "name": "Mount Washington",
+   "official": "https://www.mountwashington.ca",
+   "snow_report": "https://www.mountwashington.ca/the-mountain/snow-report/",
+   "webcam": "https://www.mountwashington.ca/webcams/",
+   "trail_map": "https://www.mountwashington.ca/the-mountain/maps-guides/",
+   "source_domains": [
+    "mountwashington.ca"
+   ],
+   "country": "CA",
+   "region": "British Columbia",
+   "page_handle": "stormwatch-mount-washington",
+   "verified": "2026-12-28"
+  },
+  {
+   "slug": "tremblant",
+   "name": "Tremblant",
+   "official": "https://www.tremblant.ca/",
+   "snow_report": "https://www.tremblant.ca/mountain-village/mountain-report",
+   "webcam": "https://www.tremblant.ca/mountain-village/webcams",
+   "trail_map": "https://www.tremblant.ca/mountain-village/maps",
+   "source_domains": [
+    "tremblant.ca"
+   ],
+   "country": "CA",
+   "region": "Quebec",
+   "page_handle": "stormwatch-tremblant",
+   "verified": "2026-12-28"
+  }
+ ]
+}
