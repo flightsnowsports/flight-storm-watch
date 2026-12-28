@@ -15,7 +15,7 @@ from app.services.open_meteo import fetch_model_snow_totals, fetch_resort_foreca
 from app.services.scoring import summarise
 
 RESORTS = json.loads((Path(__file__).parent.parent / "resorts.json").read_text())
-COUNTRIES = {"AU": "australia", "NZ": "new_zealand", "JP": "japan", "CA": "canada"}
+COUNTRIES = {"AU": "australia", "NZ": "new_zealand", "JP": "japan", "CA": "canada", "US": "usa"}
 ATTRIBUTION = ("Weather data: Open-Meteo (CC BY 4.0). Indicative forecast only "
                "— check official resort reports.")
 
@@ -88,7 +88,7 @@ def weekly_outlook_md(d: dict) -> str:
              f"{d['biggest_forecast']['snowfall_7d_cm']:.0f} cm**. "
              f"Flight Pick: **{d['flight_pick']['resort']['name']}** "
              f"(Powder Index {d['flight_pick']['powder_index']}).", ""]
-    for label, key in [("Japan", "japan"), ("Canada", "canada"),
+    for label, key in [("Japan", "japan"), ("Canada", "canada"), ("USA", "usa"),
                        ("Australia", "australia"),
                        ("New Zealand", "new_zealand")]:
         lines.append(f"## {label}")

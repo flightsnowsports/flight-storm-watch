@@ -39,7 +39,7 @@ jobs:
           python-version: "3.12"
       - name: Install static-pipeline deps
         run: pip install -r requirements-static.txt
-      - name: Fetch + compute (all 47 resorts or fail)
+      - name: Fetch + compute (all 59 resorts or fail)
         env:
           # Repo secret: Settings -> Secrets and variables -> Actions.
           # With the key set, the Open-Meteo customer endpoint is used.
@@ -50,8 +50,8 @@ jobs:
           python - <<'EOF'
           import json
           d = json.load(open("docs/storm-watch.json"))
-          n = sum(len(d[k]) for k in ("australia","new_zealand","japan","canada"))
-          assert n == 47, n
+          n = sum(len(d[k]) for k in ("australia","new_zealand","japan","canada","usa"))
+          assert n == 59, n
           assert d["source"] == "open-meteo-commercial", d["source"]
           print("OK", n, "resorts, updated", d["last_updated"])
           EOF

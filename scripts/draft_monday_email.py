@@ -1,6 +1,6 @@
 """Draft the Stormwatch Monday Outlook email from docs/storm-watch.json.
 
-Season-aware: Nov-Apr Japan+Canada, May-Oct Australia+NZ (Perth month,
+Season-aware: Nov-Apr Japan+Canada+USA, May-Oct Australia+NZ (Perth month,
 same rule as the Shopify section). Writes a Markdown draft for Jason's
 approval — NEVER sends anything. Sending is via Shopify Email to the
 "Stormwatch Monday Outlook" segment after Jason approves exact text.
@@ -13,7 +13,7 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-COUNTRIES = {"northern": [("japan", "Japan"), ("canada", "Canada")],
+COUNTRIES = {"northern": [("japan", "Japan"), ("canada", "Canada"), ("usa", "USA")],
              "southern": [("australia", "Australia"), ("new_zealand", "New Zealand")]}
 
 def season(month): return "northern" if month >= 11 or month <= 4 else "southern"
@@ -34,7 +34,7 @@ def main():
     rows.sort(key=lambda x: -x[1]["snowfall_7d_cm"])
     top, alerts = rows[:10], [x for x in rows if x[1]["snowfall_7d_cm"] >= 20][:5]
     pick = top[0] if top else None
-    where = "Japan & Canada" if s == "northern" else "Australia & NZ"
+    where = "Japan, Canada & USA" if s == "northern" else "Australia & NZ"
     L = [f"# Stormwatch Monday Outlook — draft {now:%d %B %Y} ({where})", ""]
     if pick:
         L += [f"**Subject options:**",

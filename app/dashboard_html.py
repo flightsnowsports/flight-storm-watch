@@ -37,18 +37,19 @@ def _gauge(value):
 COUNTRIES = [
     ("japan", "JAPAN", "🇯🇵"),
     ("canada", "CANADA", "🇨🇦"),
+    ("usa", "USA", "🇺🇸"),
     ("australia", "AUSTRALIA", "🇦🇺"),
     ("new_zealand", "NEW ZEALAND", "🇳🇿"),
 ]
 
 def render_dashboard(d) -> str:
-    allr = sorted(d.japan + d.canada + d.australia + d.new_zealand,
+    allr = sorted(d.japan + d.canada + d.usa + d.australia + d.new_zealand,
                   key=lambda x: (x.snowfall_7d_cm, x.powder_index), reverse=True)
     big = d.biggest_forecast; top = d.top_powder_index; pick = d.flight_pick
     month = d.last_updated.month
-    order = COUNTRIES if month >= 11 or month <= 4 else [COUNTRIES[2], COUNTRIES[3], COUNTRIES[0], COUNTRIES[1]]
-    data = {"japan": d.japan, "canada": d.canada, "australia": d.australia, "new_zealand": d.new_zealand}
-    country_name = {"JP": "Japan", "CA": "Canada", "AU": "Australia", "NZ": "New Zealand"}
+    order = COUNTRIES if month >= 11 or month <= 4 else [COUNTRIES[3], COUNTRIES[4], COUNTRIES[0], COUNTRIES[1], COUNTRIES[2]]
+    data = {"japan": d.japan, "canada": d.canada, "usa": d.usa, "australia": d.australia, "new_zealand": d.new_zealand}
+    country_name = {"JP": "Japan", "CA": "Canada", "US": "USA", "AU": "Australia", "NZ": "New Zealand"}
 
     def table(key, label, flag):
         items = data[key]
@@ -255,8 +256,8 @@ footer ul a:hover{color:#f26a1b}
 
     body = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Flight Storm Watch — Snow Forecast AU, NZ, Japan & Canada | Flight Snowsports</title>
-<meta name="description" content="7-day snowfall outlook, Powder Index and powder alerts for ski resorts in Australia, New Zealand, Japan and Canada — by Flight Snowsports, Fremantle WA.">
+<title>Flight Storm Watch — Snow Forecast AU, NZ, Japan, Canada & USA | Flight Snowsports</title>
+<meta name="description" content="7-day snowfall outlook, Powder Index and powder alerts for ski resorts in Australia, New Zealand, Japan, Canada and the USA — by Flight Snowsports, Fremantle WA.">
 <style>{css}</style></head><body>
 <header class="topbar"><div class="topbar-in">
 <a class="brand" href="{SITE}/"><img src="/static/fs-emblem.png" alt="Flight Snowsports">
@@ -270,7 +271,7 @@ footer ul a:hover{color:#f26a1b}
 
 <section class="hero"><div class="hero-in">
 <div class="hero-title"><img class="hero-emblem" src="/static/fs-emblem.png" alt="Flight Snowsports emblem"><h1>FLIGHT<br><span class="orange">STORM WATCH</span></h1></div>
-<p class="sub">AUSTRALIA, NEW ZEALAND, JAPAN &amp; CANADA'S WEEKLY SNOW OUTLOOK</p>
+<p class="sub">AUSTRALIA, NEW ZEALAND, JAPAN, CANADA &amp; USA'S WEEKLY SNOW OUTLOOK</p>
 <p class="updated">{ICONS["cal"]} LAST UPDATED&nbsp; {updated}</p>{stale}
 </div></section>
 

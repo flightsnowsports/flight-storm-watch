@@ -9,7 +9,7 @@ if __name__=="__main__":
     lines=[f"# Snow Outlook — week of {d.last_updated:%d %B %Y}","",
            f"Biggest forecast: **{d.biggest_forecast.resort.name} {d.biggest_forecast.snowfall_7d_cm:.0f} cm**. "
            f"Flight Pick: **{d.flight_pick.resort.name}** (Powder Index {d.flight_pick.powder_index}).",""]
-    for label,items in [("Japan",d.japan),("Canada",d.canada),("Australia",d.australia),("New Zealand",d.new_zealand)]:
+    for label,items in [("Japan",d.japan),("Canada",d.canada),("USA",d.usa),("Australia",d.australia),("New Zealand",d.new_zealand)]:
         lines.append(f"## {label}")
         for x in items[:5]: lines.append(f"- {x.resort.name}: {x.snowfall_7d_cm:.0f} cm / 7 days, Powder Index {x.powder_index}, best day {x.best_day}")
         lines.append("")

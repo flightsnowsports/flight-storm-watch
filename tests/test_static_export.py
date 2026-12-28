@@ -22,17 +22,20 @@ def _row(name, country, snow, idx):
 
 def test_payload_shape_matches_dashboard():
     rows = [_row("Hakuba", "JP", 125, 77), _row("Perisher", "AU", 0, 2),
-            _row("Whistler", "CA", 41, 55), _row("Cardrona", "NZ", 0, 2)]
+            _row("Whistler", "CA", 41, 55), _row("Cardrona", "NZ", 0, 2),
+            _row("Vail", "US", 30, 50)]
     d = pipeline.build_payload(rows)
     for k in ("generated_at", "last_updated", "stale", "stale_after_hours",
               "attribution", "biggest_forecast", "top_powder_index",
               "powder_alert_count", "overall_storm_risk", "powder_alerts",
-              "flight_pick", "australia", "new_zealand", "japan", "canada"):
+              "flight_pick", "australia", "new_zealand", "japan", "canada", "usa"):
         assert k in d, k
     assert d["biggest_forecast"]["resort"]["name"] == "Hakuba"
     assert d["overall_storm_risk"] == "HIGH" and d["powder_alert_count"] == 2
     json.dumps(d)  # must be JSON-serialisable as-is
-    assert "Hakuba" in pipeline.weekly_outlook_md(d)
+    assert d["usa"][0]["resort"]["name"] == "Vail"
+    md = pipeline.weekly_outlook_md(d)
+    assert "Hakuba" in md and "## USA" in md and "Vail" in md
 
 
 def test_partial_run_refused(monkeypatch):

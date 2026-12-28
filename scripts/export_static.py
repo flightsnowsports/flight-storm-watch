@@ -1,4 +1,4 @@
-"""Static export: fetch + compute all 47 resorts, write ONE JSON file.
+"""Static export: fetch + compute all 59 resorts, write ONE JSON file.
 
 Run by GitHub Actions twice daily (04:30 + 16:30 AWST). No server, no DB.
 Complete-run semantics: the output file is replaced atomically ONLY after

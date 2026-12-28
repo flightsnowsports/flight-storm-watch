@@ -6,7 +6,7 @@ from app.database import get_db
 from app.models import ForecastRun, Resort, ResortSummary
 from app.schemas import DashboardOut, ResortOut, ResortSummaryOut
 router=APIRouter(prefix="/api/v1",tags=["public"])
-COUNTRIES={"AU":"australia","NZ":"new_zealand","JP":"japan","CA":"canada"}
+COUNTRIES={"AU":"australia","NZ":"new_zealand","JP":"japan","CA":"canada","US":"usa"}
 def latest_successful_run(db):
     run=db.query(ForecastRun).filter(ForecastRun.status=="success").order_by(ForecastRun.retrieved_at.desc()).first()
     if not run: raise HTTPException(503,"Forecast temporarily unavailable")
@@ -23,12 +23,12 @@ def health(db:Session=Depends(get_db)):
     return {"status":"ok","service":"flight-storm-watch",
             "last_successful_run":run.retrieved_at.isoformat() if run else None}
 @router.get("/resorts",response_model=list[ResortOut])
-def resorts(response:Response,country:str|None=Query(default=None,pattern="^(AU|NZ|JP|CA)$"),db:Session=Depends(get_db)):
+def resorts(response:Response,country:str|None=Query(default=None,pattern="^(AU|NZ|JP|CA|US)$"),db:Session=Depends(get_db)):
     _cache(response); q=db.query(Resort).filter(Resort.is_active.is_(True))
     if country: q=q.filter(Resort.country==country)
     return q.order_by(Resort.country,Resort.name).all()
 @router.get("/rankings",response_model=list[ResortSummaryOut])
-def rankings(response:Response,country:str=Query(pattern="^(AU|NZ|JP|CA)$"),limit:int=Query(20,ge=1,le=100),db:Session=Depends(get_db)):
+def rankings(response:Response,country:str=Query(pattern="^(AU|NZ|JP|CA|US)$"),limit:int=Query(20,ge=1,le=100),db:Session=Depends(get_db)):
     _cache(response); run=latest_successful_run(db)
     rows=(db.query(ResortSummary).options(joinedload(ResortSummary.resort)).join(Resort)
         .filter(ResortSummary.forecast_run_id==run.id,Resort.country==country,Resort.is_active.is_(True))

@@ -1,0 +1,159 @@
+{
+ "generated": "2026-12-29",
+ "country": "US",
+ "asset_dir": "shopify/assets",
+ "method": "curl from official sites in resort_links.json; PIL optimise max 800px, webp stepping quality down until <80KB; trail-map PDFs rendered p1 (Mammoth p2) with pdftoppm. Webcam images are official cams-page thumbnails/promo stills unless noted, not guaranteed live stills. Null = generic fallback (see fallbacks).",
+ "resorts": {
+  "mammoth": {
+   "name": "Mammoth Mountain",
+   "official": "https://www.mammothmountain.com/",
+   "files": {
+    "logo": "fsw-mammoth-logo.webp",
+    "trailmap": "fsw-mammoth-trailmap.webp",
+    "webcam": "fsw-mammoth-webcam.webp"
+   },
+   "fallbacks": [
+    "logo: white-on-transparent wordmark - display on dark background.",
+    "webcam: official cams-page background image, not a live still (cams are YouTube live streams)."
+   ]
+  },
+  "palisades-tahoe": {
+   "name": "Palisades Tahoe",
+   "official": "https://www.palisadestahoe.com/",
+   "files": {
+    "logo": "fsw-palisades-tahoe-logo.webp",
+    "trailmap": "fsw-palisades-tahoe-trailmap.webp",
+    "webcam": "fsw-palisades-tahoe-webcam.webp"
+   },
+   "fallbacks": [
+    "trailmap: Alpine front-side map PDF p1 (resort publishes separate Olympic Valley/Alpine maps).",
+    "webcam: official webcams-page promo image, not a live still."
+   ]
+  },
+  "heavenly": {
+   "name": "Heavenly",
+   "official": "https://www.skiheavenly.com/",
+   "files": {
+    "logo": null,
+    "trailmap": null,
+    "webcam": null
+   },
+   "fallbacks": [
+    "logo/trailmap/webcam: Generic fallback: Flight Stormwatch emblem/text wordmark + link out to official page; re-fetch via live browser session (site bot-blocks curl). (skiheavenly.com returns bot-check stub to curl)"
+   ]
+  },
+  "park-city": {
+   "name": "Park City Mountain",
+   "official": "https://www.parkcitymountain.com/",
+   "files": {
+    "logo": null,
+    "trailmap": null,
+    "webcam": null
+   },
+   "fallbacks": [
+    "logo/trailmap/webcam: Generic fallback: Flight Stormwatch emblem/text wordmark + link out to official page; re-fetch via live browser session (site bot-blocks curl). (parkcitymountain.com returns bot-check stub to curl, incl. AEM trail-map PDF)"
+   ]
+  },
+  "snowbird": {
+   "name": "Snowbird",
+   "official": "https://www.snowbird.com/",
+   "files": {
+    "logo": "fsw-snowbird-logo.webp",
+    "trailmap": "fsw-snowbird-trailmap.webp",
+    "webcam": "fsw-snowbird-webcam.webp"
+   },
+   "fallbacks": [
+    "webcam: official webcams-page hero image, not a live still."
+   ]
+  },
+  "vail": {
+   "name": "Vail",
+   "official": "https://www.vail.com/",
+   "files": {
+    "logo": null,
+    "trailmap": null,
+    "webcam": null
+   },
+   "fallbacks": [
+    "logo/trailmap/webcam: Generic fallback: Flight Stormwatch emblem/text wordmark + link out to official page; re-fetch via live browser session (site bot-blocks curl). (vail.com Akamai Access Denied to curl)"
+   ]
+  },
+  "breckenridge": {
+   "name": "Breckenridge",
+   "official": "https://www.breckenridge.com/",
+   "files": {
+    "logo": null,
+    "trailmap": null,
+    "webcam": null
+   },
+   "fallbacks": [
+    "logo/trailmap/webcam: Generic fallback: Flight Stormwatch emblem/text wordmark + link out to official page; re-fetch via live browser session (site bot-blocks curl). (breckenridge.com returns bot-check stub to curl, incl. AEM 2026/27 trail-map PDF)"
+   ]
+  },
+  "aspen-snowmass": {
+   "name": "Aspen Snowmass",
+   "official": "https://www.aspensnowmass.com/",
+   "files": {
+    "logo": "fsw-aspen-snowmass-logo.webp",
+    "trailmap": "fsw-aspen-snowmass-trailmap.webp",
+    "webcam": "fsw-aspen-snowmass-webcam.webp"
+   },
+   "fallbacks": [
+    "snow_report link is Snowmass-specific report on official content.aspensnowmass.com subdomain (www equivalent redirects to error page).",
+    "webcam: official Snowmass snow-stake CTA image from mountain-cams page."
+   ]
+  },
+  "steamboat": {
+   "name": "Steamboat",
+   "official": "https://www.steamboat.com/",
+   "files": {
+    "logo": null,
+    "trailmap": null,
+    "webcam": null
+   },
+   "fallbacks": [
+    "logo/trailmap/webcam: Generic fallback: Flight Stormwatch emblem/text wordmark + link out to official page; re-fetch via live browser session (site bot-blocks curl). (steamboat.com Incapsula stub to curl)"
+   ]
+  },
+  "jackson-hole": {
+   "name": "Jackson Hole",
+   "official": "https://www.jacksonhole.com/",
+   "files": {
+    "logo": "fsw-jackson-hole-logo.webp",
+    "trailmap": "fsw-jackson-hole-trailmap.webp",
+    "webcam": "fsw-jackson-hole-webcam.webp"
+   },
+   "fallbacks": [
+    "webcam: no standalone official webcams URL verified (/webcams 404); cams are embedded in mountain-report page, so webcam link points there.",
+    "webcam image: official current-conditions background image, not a live still."
+   ]
+  },
+  "big-sky": {
+   "name": "Big Sky",
+   "official": "https://www.bigskyresort.com/",
+   "files": {
+    "logo": "fsw-big-sky-logo.webp",
+    "trailmap": "fsw-big-sky-trailmap.webp",
+    "webcam": null
+   },
+   "fallbacks": [
+    "logo: white-on-transparent mark (80x100 source) - display on dark background.",
+    "webcam: no static still easily obtainable from official cams page (candidate was promo photo, deleted); generic fallback + link out."
+   ]
+  },
+  "telluride": {
+   "name": "Telluride",
+   "official": "https://tellurideskiresort.com/",
+   "files": {
+    "logo": null,
+    "trailmap": "fsw-telluride-trailmap.webp",
+    "webcam": "fsw-telluride-webcam.webp"
+   },
+   "fallbacks": [
+    "logo: no usable logo file found on official site via curl (favicon empty); generic fallback text wordmark.",
+    "trailmap image is 2024/25 map linked from official mountain page (check for 2026/27 update before publishing).",
+    "webcam image: official netcam.jpg still from webcams page."
+   ]
+  }
+ }
+}

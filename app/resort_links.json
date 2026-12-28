@@ -712,6 +712,187 @@
    "region": "Quebec",
    "page_handle": "stormwatch-tremblant",
    "verified": "2026-12-28"
+  },
+  {
+   "slug": "mammoth",
+   "name": "Mammoth Mountain",
+   "official": "https://www.mammothmountain.com/",
+   "snow_report": "https://www.mammothmountain.com/on-the-mountain/mountain-report",
+   "webcam": "https://www.mammothmountain.com/on-the-mountain/mammoth-webcam",
+   "trail_map": "https://www.mammothmountain.com/on-the-mountain/winter-trail-map",
+   "source_domains": [
+    "www.mammothmountain.com"
+   ],
+   "country": "US",
+   "region": "California",
+   "page_handle": "stormwatch-mammoth",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "palisades-tahoe",
+   "name": "Palisades Tahoe",
+   "official": "https://www.palisadestahoe.com/",
+   "snow_report": "https://www.palisadestahoe.com/mountain-information/mountain-report",
+   "webcam": "https://www.palisadestahoe.com/mountain-information/webcams",
+   "trail_map": "https://www.palisadestahoe.com/mountain-information/trail-maps",
+   "source_domains": [
+    "www.palisadestahoe.com"
+   ],
+   "country": "US",
+   "region": "California",
+   "page_handle": "stormwatch-palisades-tahoe",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "heavenly",
+   "name": "Heavenly",
+   "official": "https://www.skiheavenly.com/",
+   "snow_report": "https://www.skiheavenly.com/the-mountain/mountain-conditions/snow-and-weather-report",
+   "webcam": "https://www.skiheavenly.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+   "trail_map": "https://www.skiheavenly.com/the-mountain/about-the-mountain/trail-map.aspx",
+   "source_domains": [
+    "www.skiheavenly.com"
+   ],
+   "country": "US",
+   "region": "California/Nevada",
+   "page_handle": "stormwatch-heavenly",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "park-city",
+   "name": "Park City Mountain",
+   "official": "https://www.parkcitymountain.com/",
+   "snow_report": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/weather-report.aspx",
+   "webcam": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams",
+   "trail_map": "https://www.parkcitymountain.com/the-mountain/about-the-mountain/trail-map.aspx",
+   "source_domains": [
+    "www.parkcitymountain.com"
+   ],
+   "country": "US",
+   "region": "Utah",
+   "page_handle": "stormwatch-park-city",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "snowbird",
+   "name": "Snowbird",
+   "official": "https://www.snowbird.com/",
+   "snow_report": "https://www.snowbird.com/the-mountain/mountain-report/current-conditions-weather/",
+   "webcam": "https://www.snowbird.com/the-mountain/webcams/view-all-webcams/",
+   "trail_map": "https://www.snowbird.com/the-mountain/maps/winter-trail-map/",
+   "source_domains": [
+    "www.snowbird.com"
+   ],
+   "country": "US",
+   "region": "Utah",
+   "page_handle": "stormwatch-snowbird",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "vail",
+   "name": "Vail",
+   "official": "https://www.vail.com/",
+   "snow_report": "https://www.vail.com/the-mountain/mountain-conditions/snow-and-weather-report",
+   "webcam": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams",
+   "trail_map": "https://www.vail.com/the-mountain/about-the-mountain/trail-map",
+   "source_domains": [
+    "www.vail.com"
+   ],
+   "country": "US",
+   "region": "Colorado",
+   "page_handle": "stormwatch-vail",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "breckenridge",
+   "name": "Breckenridge",
+   "official": "https://www.breckenridge.com/",
+   "snow_report": "https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report",
+   "webcam": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams",
+   "trail_map": "https://www.breckenridge.com/the-mountain/about-the-mountain/trail-map.aspx",
+   "source_domains": [
+    "www.breckenridge.com"
+   ],
+   "country": "US",
+   "region": "Colorado",
+   "page_handle": "stormwatch-breckenridge",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "aspen-snowmass",
+   "name": "Aspen Snowmass",
+   "official": "https://www.aspensnowmass.com/",
+   "snow_report": "https://content.aspensnowmass.com/four-mountains/snowmass/snow-and-grooming-report",
+   "webcam": "https://www.aspensnowmass.com/four-mountains/mountain-cams",
+   "trail_map": "https://www.aspensnowmass.com/four-mountains/trail-maps",
+   "source_domains": [
+    "content.aspensnowmass.com",
+    "www.aspensnowmass.com"
+   ],
+   "country": "US",
+   "region": "Colorado",
+   "page_handle": "stormwatch-aspen-snowmass",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "steamboat",
+   "name": "Steamboat",
+   "official": "https://www.steamboat.com/",
+   "snow_report": "https://www.steamboat.com/the-mountain/mountain-report",
+   "webcam": "https://www.steamboat.com/the-mountain/live-cams",
+   "trail_map": "https://www.steamboat.com/the-mountain/trail-map",
+   "source_domains": [
+    "www.steamboat.com"
+   ],
+   "country": "US",
+   "region": "Colorado",
+   "page_handle": "stormwatch-steamboat",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "jackson-hole",
+   "name": "Jackson Hole",
+   "official": "https://www.jacksonhole.com/",
+   "snow_report": "https://www.jacksonhole.com/mountain-report",
+   "webcam": "https://www.jacksonhole.com/mountain-report",
+   "trail_map": "https://www.jacksonhole.com/maps/mountain-winter",
+   "source_domains": [
+    "www.jacksonhole.com"
+   ],
+   "country": "US",
+   "region": "Wyoming",
+   "page_handle": "stormwatch-jackson-hole",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "big-sky",
+   "name": "Big Sky",
+   "official": "https://www.bigskyresort.com/",
+   "snow_report": "https://www.bigskyresort.com/current-conditions",
+   "webcam": "https://www.bigskyresort.com/current-conditions/webcams",
+   "trail_map": "https://www.bigskyresort.com/trail-maps",
+   "source_domains": [
+    "www.bigskyresort.com"
+   ],
+   "country": "US",
+   "region": "Montana",
+   "page_handle": "stormwatch-big-sky",
+   "verified": "2026-12-29"
+  },
+  {
+   "slug": "telluride",
+   "name": "Telluride",
+   "official": "https://tellurideskiresort.com/",
+   "snow_report": "https://tellurideskiresort.com/snow-report/",
+   "webcam": "https://tellurideskiresort.com/webcams/",
+   "trail_map": "https://tellurideskiresort.com/mountain/#TRAIL%20MAPS",
+   "source_domains": [
+    "tellurideskiresort.com"
+   ],
+   "country": "US",
+   "region": "Colorado",
+   "page_handle": "stormwatch-telluride",
+   "verified": "2026-12-29"
   }
  ]
 }

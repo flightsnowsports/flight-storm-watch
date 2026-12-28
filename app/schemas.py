@@ -17,5 +17,5 @@ class DashboardOut(BaseModel):
     biggest_forecast:ResortSummaryOut|None; top_powder_index:ResortSummaryOut|None
     powder_alert_count:int; overall_storm_risk:str
     australia:list[ResortSummaryOut]; new_zealand:list[ResortSummaryOut]
-    japan:list[ResortSummaryOut]; canada:list[ResortSummaryOut]
+    japan:list[ResortSummaryOut]; canada:list[ResortSummaryOut]; usa:list[ResortSummaryOut]
     powder_alerts:list[ResortSummaryOut]; flight_pick:ResortSummaryOut|None

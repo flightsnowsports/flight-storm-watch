@@ -1,0 +1,367 @@
+{
+ "generated": "2026-12-29",
+ "origin": "Perth, Western Australia (PER)",
+ "note": "Routes checked Dec 2026. No non-stop Perth-USA flights; backbone is Perth-Sydney/Brisbane-Los Angeles/San Francisco or Perth-Singapore-Los Angeles/San Francisco, then US domestic. Times are approximate door-to-door incl. typical connections and ground transfer; seasonal regional flights vary - check before booking. No prices.",
+ "resorts": {
+  "mammoth": {
+   "best_months": "Feb to Apr for deepest base and full upper mountain; Mammoth often rides into May/June in big years, so late Mar/Apr is the sweet spot for Perth school-holiday timing with spring corn. Dec/Jan storms can close the top and US-395.",
+   "who_suits": "Strong intermediates to experts, park riders (Unbound) and powder chasers who want a long season; families who like a proper town (Mammoth Lakes). Less ideal if you want ski-in village polish or a short transfer.",
+   "routes": [
+    {
+     "label": "Via Los Angeles (drive)",
+     "airlines": "Qantas Perth-Sydney-Los Angeles (or American/Delta Sydney-Los Angeles)",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX)",
+     "gateway": "Los Angeles (LAX)",
+     "ground_transfer": "Rental car/shuttle approx 5-5.5 hrs north on US-395 to Mammoth Lakes; chain controls possible in storms",
+     "approx_total_time": "Approx 26-30 hrs door to door"
+    },
+    {
+     "label": "Via Reno",
+     "airlines": "Qantas/United Perth-Sydney-San Francisco or Los Angeles + United/Alaska to Reno",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO) - Reno (RNO)",
+     "gateway": "Reno (RNO)",
+     "ground_transfer": "Rental car approx 3 hrs south on US-395",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    },
+    {
+     "label": "Via Bishop (seasonal, check dates)",
+     "airlines": "United via San Francisco/Denver to Bishop (seasonal winter service)",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO) - Bishop (BIH)",
+     "gateway": "Bishop (BIH)",
+     "ground_transfer": "Shuttle/rental approx 45 mins to Mammoth Lakes",
+     "approx_total_time": "Approx 26-30 hrs door to door when seasonal flights operate"
+    }
+   ]
+  },
+  "palisades-tahoe": {
+   "best_months": "Late Jan to Mar for cold Sierra powder and both mountains (Olympic Valley + Alpine) fully open; Mar/Apr for spring skiing and longer days. Sierra storms are big but can bring rain at base and wind holds up top.",
+   "who_suits": "Advanced/expert riders chasing KT-22, Headwall and steep Sierra terrain, plus intermediates who want two mountains on one pass. Beginners are better served at Alpine side; budget travellers should note Tahoe pricing and parking reservations.",
+   "routes": [
+    {
+     "label": "Via Reno (closest)",
+     "airlines": "Qantas/United Perth-Sydney-San Francisco + United/Alaska to Reno",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO) - Reno (RNO)",
+     "gateway": "Reno (RNO)",
+     "ground_transfer": "Shuttle/rental approx 1 hr to Olympic Valley via Truckee (I-80/SR-89)",
+     "approx_total_time": "Approx 25-29 hrs door to door"
+    },
+    {
+     "label": "Via San Francisco (drive)",
+     "airlines": "Qantas or United Perth-Sydney-San Francisco",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO)",
+     "gateway": "San Francisco (SFO)",
+     "ground_transfer": "Rental car/coach approx 3-3.5 hrs via I-80 to Truckee/Olympic Valley; chain controls in storms",
+     "approx_total_time": "Approx 24-28 hrs door to door"
+    },
+    {
+     "label": "Via Sacramento",
+     "airlines": "Qantas/United via Sydney + San Francisco/Los Angeles to Sacramento",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Sacramento (SMF)",
+     "gateway": "Sacramento (SMF)",
+     "ground_transfer": "Rental car approx 2 hrs via I-80",
+     "approx_total_time": "Approx 26-30 hrs door to door"
+    }
+   ]
+  },
+  "heavenly": {
+   "best_months": "Feb to mid-Mar for best coverage in Mott/Killebrew canyons and lake-view groomers; late Mar for spring sun. Wind can close upper lifts/gondola on storm days.",
+   "who_suits": "Intermediates who want huge groomed mileage with Lake Tahoe views, groups mixing skiing with South Lake Tahoe nightlife/casinos, Epic Pass holders. Experts get tree/canyon pockets but less sustained steep than Palisades/Kirkwood.",
+   "routes": [
+    {
+     "label": "Via Reno (closest)",
+     "airlines": "Qantas/United Perth-Sydney-San Francisco + United/Alaska to Reno",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO) - Reno (RNO)",
+     "gateway": "Reno (RNO)",
+     "ground_transfer": "South Tahoe Airporter shuttle/rental approx 1 hr 15 mins to South Lake Tahoe/Stateline",
+     "approx_total_time": "Approx 25-29 hrs door to door"
+    },
+    {
+     "label": "Via San Francisco (drive)",
+     "airlines": "Qantas or United Perth-Sydney-San Francisco",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO)",
+     "gateway": "San Francisco (SFO)",
+     "ground_transfer": "Rental car approx 3.5-4 hrs via US-50 over Echo Summit",
+     "approx_total_time": "Approx 25-29 hrs door to door"
+    },
+    {
+     "label": "Via Sacramento",
+     "airlines": "Qantas/United via Sydney + Los Angeles/San Francisco to Sacramento",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Sacramento (SMF)",
+     "gateway": "Sacramento (SMF)",
+     "ground_transfer": "Rental car approx 2-2.5 hrs via US-50",
+     "approx_total_time": "Approx 26-30 hrs door to door"
+    }
+   ]
+  },
+  "park-city": {
+   "best_months": "Late Jan to mid-Mar for Utah powder with full 7,300 acres open; Feb is peak snow quality but also peak crowds/prices. Early Dec can be thin on Canyons side.",
+   "who_suits": "Families and mixed-ability groups wanting a real town (Main Street), huge intermediate terrain and easy airport access; Epic Pass holders. Powder purists usually prefer Cottonwood Canyons snow.",
+   "routes": [
+    {
+     "label": "Via Salt Lake City (easiest Utah access)",
+     "airlines": "Qantas Perth-Sydney-Los Angeles/San Francisco + American/Delta/United to Salt Lake City",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Salt Lake City (SLC)",
+     "gateway": "Salt Lake City (SLC)",
+     "ground_transfer": "Shuttle/rental approx 45 mins via I-80 to Park City",
+     "approx_total_time": "Approx 24-28 hrs door to door"
+    },
+    {
+     "label": "Via San Francisco to Salt Lake City",
+     "airlines": "United Perth-Sydney-San Francisco-Salt Lake City (or Qantas to SFO + United/Delta)",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO) - Salt Lake City (SLC)",
+     "gateway": "Salt Lake City (SLC)",
+     "ground_transfer": "Shuttle approx 45 mins",
+     "approx_total_time": "Approx 24-28 hrs door to door"
+    },
+    {
+     "label": "Via Singapore/Los Angeles",
+     "airlines": "Singapore Airlines Perth-Singapore-Los Angeles + Delta/American to Salt Lake City",
+     "route": "Perth (PER) - Singapore (SIN) - Los Angeles (LAX) - Salt Lake City (SLC)",
+     "gateway": "Salt Lake City (SLC)",
+     "ground_transfer": "Shuttle approx 45 mins",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    }
+   ]
+  },
+  "snowbird": {
+   "best_months": "Late Jan to Mar for the famous Utah powder cycle; Snowbird often stays open into May, so Apr can be excellent value with a deep base. Canyon road (SR-210) closures/avalanche control can delay access on big days.",
+   "who_suits": "Advanced/expert riders who want steep, deep, no-frills big-mountain terrain 45 mins from an international airport. Beginners and village/nightlife seekers should look at Park City instead.",
+   "routes": [
+    {
+     "label": "Via Salt Lake City",
+     "airlines": "Qantas Perth-Sydney-Los Angeles + Delta/American to Salt Lake City",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Salt Lake City (SLC)",
+     "gateway": "Salt Lake City (SLC)",
+     "ground_transfer": "Shuttle/UTA ski bus/rental approx 45-60 mins up Little Cottonwood Canyon (SR-210, traction law in storms)",
+     "approx_total_time": "Approx 24-28 hrs door to door"
+    },
+    {
+     "label": "Via San Francisco to Salt Lake City",
+     "airlines": "United Perth-Sydney-San Francisco-Salt Lake City",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO) - Salt Lake City (SLC)",
+     "gateway": "Salt Lake City (SLC)",
+     "ground_transfer": "Shuttle approx 45-60 mins",
+     "approx_total_time": "Approx 24-28 hrs door to door"
+    },
+    {
+     "label": "Via Dallas/Fort Worth",
+     "airlines": "Qantas Perth-Sydney-Dallas/Fort Worth + American to Salt Lake City",
+     "route": "Perth (PER) - Sydney (SYD) - Dallas/Fort Worth (DFW) - Salt Lake City (SLC)",
+     "gateway": "Salt Lake City (SLC)",
+     "ground_transfer": "Shuttle approx 45-60 mins",
+     "approx_total_time": "Approx 26-30 hrs door to door"
+    }
+   ]
+  },
+  "vail": {
+   "best_months": "Late Jan to mid-Mar: Back Bowls and Blue Sky Basin need base depth, usually best Feb/Mar. Late Mar/Apr spring skiing is reliable given altitude.",
+   "who_suits": "Intermediates to advanced who want the biggest groomed network plus Back Bowls, polished villages and Epic Pass value; families wanting full-service resort. Not a budget trip, and experts wanting sustained steep should pair with Beaver Creek/A-Basin days.",
+   "routes": [
+    {
+     "label": "Via Denver",
+     "airlines": "Qantas/United Perth-Sydney-Los Angeles/San Francisco + United/Southwest to Denver",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Denver (DEN)",
+     "gateway": "Denver (DEN)",
+     "ground_transfer": "Epic Mountain Express shuttle/rental approx 2 hrs via I-70 (traffic/weather dependent)",
+     "approx_total_time": "Approx 25-29 hrs door to door"
+    },
+    {
+     "label": "Via Eagle County (closest)",
+     "airlines": "United/American via Los Angeles/Denver/Dallas to Eagle County (seasonal)",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Eagle County (EGE)",
+     "gateway": "Eagle County (EGE)",
+     "ground_transfer": "Shuttle approx 40 mins to Vail Village",
+     "approx_total_time": "Approx 25-29 hrs door to door when seasonal flights operate"
+    },
+    {
+     "label": "Via Singapore/Los Angeles/Denver",
+     "airlines": "Singapore Airlines Perth-Singapore-Los Angeles + United to Denver",
+     "route": "Perth (PER) - Singapore (SIN) - Los Angeles (LAX) - Denver (DEN)",
+     "gateway": "Denver (DEN)",
+     "ground_transfer": "Shuttle approx 2 hrs via I-70",
+     "approx_total_time": "Approx 28-32 hrs door to door"
+    }
+   ]
+  },
+  "breckenridge": {
+   "best_months": "Feb to Mar for high-alpine terrain (Peaks 6/7/8 bowls) and town buzz; season runs to late Apr/May most years. Jan can be bitterly cold and windy up top.",
+   "who_suits": "Mixed groups and families wanting a historic mining town, five peaks of progression terrain and Epic Pass access; park riders. Anyone altitude-sensitive should acclimatise in Denver first - sleeping at ~2,926m is no joke from Perth.",
+   "routes": [
+    {
+     "label": "Via Denver",
+     "airlines": "Qantas/United Perth-Sydney-Los Angeles/San Francisco + United/Southwest to Denver",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Denver (DEN)",
+     "gateway": "Denver (DEN)",
+     "ground_transfer": "Epic Mountain Express shuttle/rental approx 1.5-2 hrs via I-70/Hoosier Pass route",
+     "approx_total_time": "Approx 25-29 hrs door to door"
+    },
+    {
+     "label": "Via Eagle County",
+     "airlines": "United/American via Los Angeles/Denver to Eagle County (seasonal)",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Eagle County (EGE)",
+     "gateway": "Eagle County (EGE)",
+     "ground_transfer": "Shuttle/rental approx 1.5 hrs via I-70",
+     "approx_total_time": "Approx 25-29 hrs door to door when seasonal flights operate"
+    },
+    {
+     "label": "Via San Francisco/Denver",
+     "airlines": "United Perth-Sydney-San Francisco-Denver",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO) - Denver (DEN)",
+     "gateway": "Denver (DEN)",
+     "ground_transfer": "Shuttle approx 1.5-2 hrs",
+     "approx_total_time": "Approx 25-29 hrs door to door"
+    }
+   ]
+  },
+  "aspen-snowmass": {
+   "best_months": "Late Jan to mid-Mar for all four mountains and Highland Bowl; Mar for spring events and longer days. Dec can be thin at Buttermilk/lower Snowmass.",
+   "who_suits": "Groups wanting variety: Snowmass cruisers/family terrain, Highlands expert bowl, Ajax town laps, Buttermilk parks/beginners. Premium pricing; Ikon/Mountain Collective rather than Epic.",
+   "routes": [
+    {
+     "label": "Via Aspen/Pitkin County (closest)",
+     "airlines": "United/American/Delta via Los Angeles/Denver/Dallas to Aspen (seasonal, weather-sensitive)",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Aspen (ASE)",
+     "gateway": "Aspen (ASE)",
+     "ground_transfer": "Shuttle/taxi approx 15 mins to Snowmass Village, free RFTA buses between mountains",
+     "approx_total_time": "Approx 25-29 hrs door to door when flights operate"
+    },
+    {
+     "label": "Via Eagle County",
+     "airlines": "United/American via Los Angeles/Denver to Eagle County (seasonal)",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Eagle County (EGE)",
+     "gateway": "Eagle County (EGE)",
+     "ground_transfer": "Shuttle/rental approx 1.5 hrs via CO-82",
+     "approx_total_time": "Approx 25-29 hrs door to door"
+    },
+    {
+     "label": "Via Denver (drive)",
+     "airlines": "Qantas/United Perth-Sydney-Los Angeles/San Francisco + United to Denver",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Denver (DEN)",
+     "gateway": "Denver (DEN)",
+     "ground_transfer": "Shuttle/rental approx 3.5-4 hrs via I-70/Glenwood Canyon (Independence Pass closed in winter)",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    }
+   ]
+  },
+  "steamboat": {
+   "best_months": "Late Jan to early Mar for Champagne Powder tree skiing; Steamboat is a reliable early-season performer too. Mar spring skiing in the aspens is a local favourite.",
+   "who_suits": "Intermediates/advanced who love gladed tree runs, families wanting a genuine western town and hot springs, Ikon Pass holders. Less sustained steep/alpine than Jackson/Telluride.",
+   "routes": [
+    {
+     "label": "Via Hayden/Yampa Valley (closest)",
+     "airlines": "United/Alaska/Southwest via Denver/Los Angeles/San Francisco to Hayden (seasonal)",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Hayden (HDN)",
+     "gateway": "Hayden (HDN)",
+     "ground_transfer": "Shuttle/rental approx 30 mins to Steamboat Springs",
+     "approx_total_time": "Approx 25-29 hrs door to door when seasonal flights operate"
+    },
+    {
+     "label": "Via Denver (drive)",
+     "airlines": "Qantas/United Perth-Sydney-Los Angeles/San Francisco + United to Denver",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Denver (DEN)",
+     "gateway": "Denver (DEN)",
+     "ground_transfer": "Shuttle/rental approx 3 hrs via I-70/US-40 over Rabbit Ears Pass",
+     "approx_total_time": "Approx 26-30 hrs door to door"
+    },
+    {
+     "label": "Via Eagle County",
+     "airlines": "United/American via Los Angeles/Denver to Eagle County (seasonal)",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Eagle County (EGE)",
+     "gateway": "Eagle County (EGE)",
+     "ground_transfer": "Rental approx 2 hrs via CO-131",
+     "approx_total_time": "Approx 26-30 hrs door to door"
+    }
+   ]
+  },
+  "jackson-hole": {
+   "best_months": "Late Jan to early Mar for Teton powder and full tram terrain; Jackson can be very cold in Jan. Late Mar/Apr corn cycles on south aspects.",
+   "who_suits": "Expert/advanced riders wanting Corbet's, tram laps and serious vertical; intermediates have Casper/Apres Vous but beginners are limited. Ikon (7 days) / Mountain Collective.",
+   "routes": [
+    {
+     "label": "Via Jackson Hole Airport (closest)",
+     "airlines": "United/American/Delta via Los Angeles/Denver/Dallas/Salt Lake City to Jackson (seasonal)",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Jackson (JAC)",
+     "gateway": "Jackson (JAC)",
+     "ground_transfer": "Shuttle/taxi approx 20-30 mins to Teton Village",
+     "approx_total_time": "Approx 25-29 hrs door to door when seasonal flights operate"
+    },
+    {
+     "label": "Via Salt Lake City (drive)",
+     "airlines": "Qantas Perth-Sydney-Los Angeles + Delta to Salt Lake City",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Salt Lake City (SLC)",
+     "gateway": "Salt Lake City (SLC)",
+     "ground_transfer": "Rental approx 4.5-5 hrs via US-89/Star Valley (winter driving)",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    },
+    {
+     "label": "Via Denver to Jackson",
+     "airlines": "United Perth-Sydney-San Francisco-Denver-Jackson",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO) - Denver (DEN) - Jackson (JAC)",
+     "gateway": "Jackson (JAC)",
+     "ground_transfer": "Shuttle approx 20-30 mins",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    }
+   ]
+  },
+  "big-sky": {
+   "best_months": "Late Jan to mid-Mar for Lone Peak tram terrain and cold Montana powder; Big Sky's size means fresh lines last. Early season can be rocky off Lone Peak.",
+   "who_suits": "Advanced/expert riders wanting huge acreage, tram-accessed steeps and short lift lines; families who want a big resort without Colorado crowds. Ikon/Mountain Collective. Village nightlife is quieter than Park City/Breck.",
+   "routes": [
+    {
+     "label": "Via Bozeman (closest)",
+     "airlines": "United/Alaska/Delta/American via Los Angeles/Denver/Salt Lake City to Bozeman",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Bozeman (BZN)",
+     "gateway": "Bozeman (BZN)",
+     "ground_transfer": "Shuttle/rental approx 1 hr via US-191 through Gallatin Canyon",
+     "approx_total_time": "Approx 25-29 hrs door to door"
+    },
+    {
+     "label": "Via Denver to Bozeman",
+     "airlines": "United Perth-Sydney-San Francisco-Denver-Bozeman",
+     "route": "Perth (PER) - Sydney (SYD) - San Francisco (SFO) - Denver (DEN) - Bozeman (BZN)",
+     "gateway": "Bozeman (BZN)",
+     "ground_transfer": "Shuttle approx 1 hr",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    },
+    {
+     "label": "Via Salt Lake City to Bozeman",
+     "airlines": "Qantas Perth-Sydney-Los Angeles + Delta Los Angeles-Salt Lake City-Bozeman",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Salt Lake City (SLC) - Bozeman (BZN)",
+     "gateway": "Bozeman (BZN)",
+     "ground_transfer": "Shuttle approx 1 hr",
+     "approx_total_time": "Approx 27-31 hrs door to door"
+    }
+   ]
+  },
+  "telluride": {
+   "best_months": "Late Jan to mid-Mar for Gold Hill/Palmyra hike-to terrain and Revelation Bowl; Mar for sunny San Juan spring days. Telluride is remote and snow can be thinner than northern Colorado in dry years.",
+   "who_suits": "Advanced/expert riders wanting steep, uncrowded terrain plus a stunning historic box-canyon town and free gondola; intermediates get long cruisers. Not on Epic/Ikon full access (Epic limited days - check current pass terms).",
+   "routes": [
+    {
+     "label": "Via Montrose (closest practical)",
+     "airlines": "United/American via Denver/Dallas to Montrose (seasonal)",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Denver (DEN) - Montrose (MTJ)",
+     "gateway": "Montrose (MTJ)",
+     "ground_transfer": "Shuttle/rental approx 1.5 hrs to Telluride/Mountain Village",
+     "approx_total_time": "Approx 27-31 hrs door to door when seasonal flights operate"
+    },
+    {
+     "label": "Via Telluride Airport (limited)",
+     "airlines": "United/Denver Air Connection via Denver/Phoenix to Telluride (limited seasonal)",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Denver (DEN) - Telluride (TEX)",
+     "gateway": "Telluride (TEX)",
+     "ground_transfer": "Shuttle approx 15 mins",
+     "approx_total_time": "Approx 27-31 hrs door to door when flights operate; weather diversions common"
+    },
+    {
+     "label": "Via Denver (drive)",
+     "airlines": "Qantas/United Perth-Sydney-Los Angeles + United to Denver",
+     "route": "Perth (PER) - Sydney (SYD) - Los Angeles (LAX) - Denver (DEN)",
+     "gateway": "Denver (DEN)",
+     "ground_transfer": "Rental/shuttle approx 6-7 hrs via US-50/US-550; usually paired with an overnight stop",
+     "approx_total_time": "Approx 29-34 hrs door to door"
+    }
+   ]
+  }
+ }
+}
